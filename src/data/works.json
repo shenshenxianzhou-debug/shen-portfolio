@@ -1,21 +1,35 @@
 {
-  "total_photos": 90,
-  "total_works": 76,
+  "total_photos": 165,
+  "total_works": 149,
   "counts": {
     "菜品": {
-      "photos": 80,
-      "works": 69
+      "photos": 154,
+      "works": 141
     },
     "场景": {
       "photos": 7,
       "works": 5
     },
     "饮品": {
-      "photos": 3,
-      "works": 2
+      "photos": 4,
+      "works": 3
     }
   },
   "home_slider": [
+    "gongjiao-ruge-01",
+    "qinaide-waizuiwa-01",
+    "rensheng-siwei",
+    "xiaoguan-tese-jihe",
+    "qiaoshi-fangyu-yulazi",
+    "shougong-mo-qinghuajiao",
+    "yinghua-01",
+    "heshui-huanglading",
+    "lianzi-haishen-penhuo",
+    "laochengdu-fagao",
+    "huajiao-yanju-diwangxie",
+    "heisonglu-men-baoyu"
+  ],
+  "home_slider_current": [
     "gongjiao-ruge-01",
     "qinaide-waizuiwa-01",
     "xiaoguan-tese-jihe",
@@ -44,6 +58,7 @@
     }
   ],
   "xinpianchang_profile": "https://www.xinpianchang.com/u10948584",
+  "brand": "灵活的左撇子",
   "works": [
     {
       "id": "gongjiao-ruge",
@@ -79,7 +94,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "sancui",
@@ -102,7 +118,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jiunian-baihe-wugu-jiyu-tang",
@@ -125,7 +142,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jiunian-baihe-lianzi-dun-xueli",
@@ -148,7 +166,8 @@
           "thumb_w": 1600,
           "thumb_h": 1200
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "qinaide-waizuiwa",
@@ -184,7 +203,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "nongjia-larou",
@@ -207,7 +227,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "luya",
@@ -230,7 +251,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yeerba",
@@ -253,7 +275,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "siji-yutou",
@@ -302,7 +325,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "sixiaolong",
@@ -325,7 +349,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "huajiao-yanju-diwangxie",
@@ -348,7 +373,8 @@
           "thumb_w": 1600,
           "thumb_h": 1068
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "dadao-erpian",
@@ -371,7 +397,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "daqian-ganshao-haishen",
@@ -394,7 +421,8 @@
           "thumb_w": 1600,
           "thumb_h": 1066
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "dahuangyu",
@@ -417,7 +445,8 @@
           "thumb_w": 1600,
           "thumb_h": 1068
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jiangzhi-huajiao-yuanbao",
@@ -440,7 +469,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yibin-yacai-dongporou",
@@ -463,7 +493,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "gongbao-meigui-xiaqiu",
@@ -499,7 +530,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "gongbao-xiaqiu",
@@ -522,7 +554,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jiashao-daipi-tanyangpai",
@@ -545,7 +578,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "xiaodie-hezhao",
@@ -568,7 +602,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "xiaoguan-tese-jihe",
@@ -591,7 +626,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "diwangxie",
@@ -614,7 +650,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "deshang-caipin",
@@ -637,7 +674,8 @@
           "thumb_w": 1600,
           "thumb_h": 1028
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "tuisha-wangyue",
@@ -660,7 +698,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "qingjiao-maoxuewang",
@@ -697,7 +736,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "chunsun-chaorou",
@@ -720,7 +760,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "puning-doujiang-ju-heixie",
@@ -743,7 +784,8 @@
           "thumb_w": 1600,
           "thumb_h": 1200
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jiaoxiang-songyexie",
@@ -766,7 +808,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "hanyuan-tanzirou-baozi",
@@ -802,7 +845,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "qingdun-niurou-tangguo",
@@ -825,7 +869,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "hougu-junxiang-dunjitang",
@@ -861,7 +906,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "fanqie-yuanzi-tang",
@@ -884,7 +930,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yanwei-maoniurou",
@@ -907,7 +954,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "zhuyanwo-chao-tujidan",
@@ -930,7 +978,8 @@
           "thumb_w": 1600,
           "thumb_h": 1066
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "fenzheng-paigu",
@@ -953,7 +1002,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "tangyou-guozi",
@@ -976,7 +1026,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "hongtang-xiaoguokui",
@@ -999,7 +1050,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "cuilv-shuidiao-youyu",
@@ -1022,7 +1074,8 @@
           "thumb_w": 1600,
           "thumb_h": 1068
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "laochengdu-fagao",
@@ -1045,7 +1098,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "laomian-kaihua-mantou",
@@ -1068,7 +1122,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "ganyou-huagu-shao-tijin",
@@ -1091,7 +1146,8 @@
           "thumb_w": 1600,
           "thumb_h": 1068
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "lawei-xiaosanlong",
@@ -1114,7 +1170,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "larou-xiangchang-pinpan",
@@ -1137,7 +1194,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "lianzi-haishen-penhuo",
@@ -1160,7 +1218,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "congxiang-diwen-niushe",
@@ -1183,7 +1242,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "xiatang-dongxingban",
@@ -1206,7 +1266,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "xiatang-luobosi-zhu-geli",
@@ -1229,7 +1290,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "mayishangshu",
@@ -1251,8 +1313,28 @@
           "full_h": 2000,
           "thumb_w": 1600,
           "thumb_h": 1067
+        },
+        {
+          "slug": "mayishangshu-02",
+          "title": "蚂蚁上树",
+          "source": "蚂蚁上树.jpg",
+          "orient": "landscape",
+          "full": "full/mayishangshu-02.jpg",
+          "thumb": "thumbs/mayishangshu-02.jpg",
+          "thumb_webp": "thumbs-webp/mayishangshu-02.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "add-to-existing"
         }
-      ]
+      ],
+      "status": "add-image",
+      "notes": "同一道菜的新角度（静物摆盘）。旧图是浇汁动态，构图更有张力且原图 7008×4672 / 15.81MB，予以保留并作为该组主图；本张作为第二张加入。"
     },
     {
       "id": "shunan-zhusun-qingjiao-dajiaoyu",
@@ -1275,7 +1357,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "lahu-mamaya",
@@ -1298,7 +1381,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "laziji-qiangguo-guaiwei-nanmeishen",
@@ -1334,7 +1418,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "chunxiang-wuyupian",
@@ -1357,7 +1442,8 @@
           "thumb_w": 1600,
           "thumb_h": 1200
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jinjiao-dahuangyu",
@@ -1380,7 +1466,8 @@
           "thumb_w": 1600,
           "thumb_h": 1068
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jinyang-qinghuajiao-sizitou-bao",
@@ -1403,7 +1490,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "jinxiu-laoban-shishu",
@@ -1426,7 +1514,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "xueli-dun-yiner",
@@ -1449,7 +1538,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "xuehua-jinao",
@@ -1472,7 +1562,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "qingjiao-liangfen",
@@ -1508,7 +1599,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "feiyi-jiunian-dongcai-dongporou",
@@ -1531,7 +1623,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "guanpai-bao-sancui",
@@ -1554,7 +1647,8 @@
           "thumb_w": 1600,
           "thumb_h": 1069
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "guanpai-qingjiao-maoxuewang",
@@ -1577,7 +1671,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yujiao-daqingxie",
@@ -1600,7 +1695,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yujiao-bao-sancui",
@@ -1623,7 +1719,8 @@
           "thumb_w": 1600,
           "thumb_h": 1200
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yudoujiang-huajiao",
@@ -1646,7 +1743,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yulazi-huobao-yaofang",
@@ -1669,7 +1767,8 @@
           "thumb_w": 1600,
           "thumb_h": 1200
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yulazi-men-jiangtuan",
@@ -1705,7 +1804,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "luerjiu-baozi",
@@ -1728,7 +1828,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "mapo-doufu-maoniujin",
@@ -1751,7 +1852,8 @@
           "thumb_w": 1600,
           "thumb_h": 1066
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "xuehua-niurou-shaomai",
@@ -1774,7 +1876,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "nongjia-fenggan-ji",
@@ -1797,7 +1900,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "qiaoshi-fangyu-yulazi",
@@ -1820,7 +1924,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "shougong-paocai",
@@ -1856,7 +1961,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "shougong-mo-qinghuajiao",
@@ -1879,7 +1985,8 @@
           "thumb_w": 1600,
           "thumb_h": 1067
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "laomian-kaihua-process",
@@ -1916,7 +2023,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "meixianghong",
@@ -1939,7 +2047,8 @@
           "thumb_w": 1067,
           "thumb_h": 1600
         }
-      ]
+      ],
+      "status": "retain"
     },
     {
       "id": "yinghua",
@@ -1974,6 +2083,2289 @@
           "full_h": 3000,
           "thumb_w": 1067,
           "thumb_h": 1600
+        }
+      ],
+      "status": "retain"
+    },
+    {
+      "id": "dongxingban",
+      "title": "东星斑",
+      "all_titles": [
+        "东星斑"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与旧作「虾汤东星斑」是不同摆盘（横图火锅配生切与白碗整鱼），旧作保留。",
+      "images": [
+        {
+          "slug": "dongxingban",
+          "title": "东星斑",
+          "source": "东星斑.jpg",
+          "orient": "landscape",
+          "full": "full/dongxingban.jpg",
+          "thumb": "thumbs/dongxingban.jpg",
+          "thumb_webp": "thumbs-webp/dongxingban.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 6483,
+          "orig_h": 4322,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "wugu-fengdeng",
+      "title": "五谷丰登",
+      "all_titles": [
+        "五谷丰登"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "wugu-fengdeng",
+          "title": "五谷丰登",
+          "source": "五谷丰登.jpg",
+          "orient": "landscape",
+          "full": "full/wugu-fengdeng.jpg",
+          "thumb": "thumbs/wugu-fengdeng.jpg",
+          "thumb_webp": "thumbs-webp/wugu-fengdeng.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "rensheng-siwei",
+      "title": "人生四位",
+      "all_titles": [
+        "人生四位"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "四小碗揭盖，建议纳入主页轮播。",
+      "images": [
+        {
+          "slug": "rensheng-siwei",
+          "title": "人生四位",
+          "source": "人生四位.jpg",
+          "orient": "landscape",
+          "full": "full/rensheng-siwei.jpg",
+          "thumb": "thumbs/rensheng-siwei.jpg",
+          "thumb_webp": "thumbs-webp/rensheng-siwei.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "xufu-zaodan-shao-qingxie",
+      "title": "叙府糟蛋烧青蟹",
+      "all_titles": [
+        "叙府糟蛋烧青蟹"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "xufu-zaodan-shao-qingxie",
+          "title": "叙府糟蛋烧青蟹",
+          "source": "叙府糟蛋烧青蟹.jpg",
+          "orient": "landscape",
+          "full": "full/xufu-zaodan-shao-qingxie.jpg",
+          "thumb": "thumbs/xufu-zaodan-shao-qingxie.jpg",
+          "thumb_webp": "thumbs-webp/xufu-zaodan-shao-qingxie.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "gufa-zheng-jiangtuan",
+      "title": "古法蒸江团",
+      "all_titles": [
+        "古法蒸江团"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "gufa-zheng-jiangtuan",
+          "title": "古法蒸江团",
+          "source": "古法蒸江团.jpg",
+          "orient": "landscape",
+          "full": "full/gufa-zheng-jiangtuan.jpg",
+          "thumb": "thumbs/gufa-zheng-jiangtuan.jpg",
+          "thumb_webp": "thumbs-webp/gufa-zheng-jiangtuan.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "gushu-huaner-gao",
+      "title": "古蜀环珥糕",
+      "all_titles": [
+        "古蜀环珥糕"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "gushu-huaner-gao",
+          "title": "古蜀环珥糕",
+          "source": "古蜀环珥糕.jpg",
+          "orient": "landscape",
+          "full": "full/gushu-huaner-gao.jpg",
+          "thumb": "thumbs/gushu-huaner-gao.jpg",
+          "thumb_webp": "thumbs-webp/gushu-huaner-gao.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "sichuan-huiguorou",
+      "title": "四川回锅肉",
+      "all_titles": [
+        "四川回锅肉"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "竖图。",
+      "images": [
+        {
+          "slug": "sichuan-huiguorou",
+          "title": "四川回锅肉",
+          "source": "四川回锅肉.jpg",
+          "orient": "portrait",
+          "full": "full/sichuan-huiguorou.jpg",
+          "thumb": "thumbs/sichuan-huiguorou.jpg",
+          "thumb_webp": "thumbs-webp/sichuan-huiguorou.webp",
+          "full_w": 2001,
+          "full_h": 3000,
+          "thumb_w": 1067,
+          "thumb_h": 1600,
+          "orig_w": 6364,
+          "orig_h": 9542,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "fuqi-feipian",
+      "title": "夫妻肺片",
+      "all_titles": [
+        "夫妻肺片"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "fuqi-feipian",
+          "title": "夫妻肺片",
+          "source": "夫妻肺片.jpg",
+          "orient": "landscape",
+          "full": "full/fuqi-feipian.jpg",
+          "thumb": "thumbs/fuqi-feipian.jpg",
+          "thumb_webp": "thumbs-webp/fuqi-feipian.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4086,
+          "orig_h": 2724,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jiangzhi-rewei-laoma-tihua",
+      "title": "姜汁热味老妈蹄花",
+      "all_titles": [
+        "姜汁热味老妈蹄花"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "jiangzhi-rewei-laoma-tihua",
+          "title": "姜汁热味老妈蹄花",
+          "source": "姜汁热味老妈蹄花.jpg",
+          "orient": "landscape",
+          "full": "full/jiangzhi-rewei-laoma-tihua.jpg",
+          "thumb": "thumbs/jiangzhi-rewei-laoma-tihua.jpg",
+          "thumb_webp": "thumbs-webp/jiangzhi-rewei-laoma-tihua.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jiangzhi-bocai",
+      "title": "姜汁菠菜",
+      "all_titles": [
+        "姜汁菠菜"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "jiangzhi-bocai",
+          "title": "姜汁菠菜",
+          "source": "姜汁菠菜.jpg",
+          "orient": "landscape",
+          "full": "full/jiangzhi-bocai.jpg",
+          "thumb": "thumbs/jiangzhi-bocai.jpg",
+          "thumb_webp": "thumbs-webp/jiangzhi-bocai.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "gongbao-yinxueyu",
+      "title": "宫爆银鳕鱼",
+      "all_titles": [
+        "宫爆银鳕鱼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "文件名作「宫爆」，按文件名保留，不改成宫保。",
+      "images": [
+        {
+          "slug": "gongbao-yinxueyu",
+          "title": "宫爆银鳕鱼",
+          "source": "宫爆银鳕鱼.jpg",
+          "orient": "landscape",
+          "full": "full/gongbao-yinxueyu.jpg",
+          "thumb": "thumbs/gongbao-yinxueyu.jpg",
+          "thumb_webp": "thumbs-webp/gongbao-yinxueyu.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "xiaochao-dougan",
+      "title": "小炒豆干",
+      "all_titles": [
+        "小炒豆干"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "xiaochao-dougan",
+          "title": "小炒豆干",
+          "source": "小炒豆干.jpg",
+          "orient": "landscape",
+          "full": "full/xiaochao-dougan.jpg",
+          "thumb": "thumbs/xiaochao-dougan.jpg",
+          "thumb_webp": "thumbs-webp/xiaochao-dougan.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "chuanhongpi-huangjinrou",
+      "title": "川红皮黄金肉",
+      "all_titles": [
+        "川红皮黄金肉"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "chuanhongpi-huangjinrou",
+          "title": "川红皮黄金肉",
+          "source": "川红皮黄金肉.jpg",
+          "orient": "landscape",
+          "full": "full/chuanhongpi-huangjinrou.jpg",
+          "thumb": "thumbs/chuanhongpi-huangjinrou.jpg",
+          "thumb_webp": "thumbs-webp/chuanhongpi-huangjinrou.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "ganban-gezhen",
+      "title": "干拌鸽胗",
+      "all_titles": [
+        "干拌鸽胗"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "ganban-gezhen",
+          "title": "干拌鸽胗",
+          "source": "干拌鸽胗.jpg",
+          "orient": "landscape",
+          "full": "full/ganban-gezhen.jpg",
+          "thumb": "thumbs/ganban-gezhen.jpg",
+          "thumb_webp": "thumbs-webp/ganban-gezhen.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1066,
+          "orig_w": 4594,
+          "orig_h": 3062,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "ganbian-shunan-zhusun-youyusi",
+      "title": "干煸蜀南竹笋鱿鱼丝",
+      "all_titles": [
+        "干煸蜀南竹笋鱿鱼丝"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "ganbian-shunan-zhusun-youyusi",
+          "title": "干煸蜀南竹笋鱿鱼丝",
+          "source": "干煸蜀南竹笋鱿鱼丝.jpg",
+          "orient": "landscape",
+          "full": "full/ganbian-shunan-zhusun-youyusi.jpg",
+          "thumb": "thumbs/ganbian-shunan-zhusun-youyusi.jpg",
+          "thumb_webp": "thumbs-webp/ganbian-shunan-zhusun-youyusi.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "guangchang-lianzi-jiunian-baihe",
+      "title": "广场莲子九年百合",
+      "all_titles": [
+        "广场莲子九年百合"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与旧作「九年百合莲子炖雪梨」接近但菜名不同（无雪梨），两道都保留。",
+      "images": [
+        {
+          "slug": "guangchang-lianzi-jiunian-baihe",
+          "title": "广场莲子九年百合",
+          "source": "广场莲子九年百合.jpg",
+          "orient": "landscape",
+          "full": "full/guangchang-lianzi-jiunian-baihe.jpg",
+          "thumb": "thumbs/guangchang-lianzi-jiunian-baihe.jpg",
+          "thumb_webp": "thumbs-webp/guangchang-lianzi-jiunian-baihe.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "xinjiang-fanqie-wei-niunan",
+      "title": "新疆番茄煨牛腩配法式面包片",
+      "all_titles": [
+        "新疆番茄煨牛腩配法式面包片"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "xinjiang-fanqie-wei-niunan",
+          "title": "新疆番茄煨牛腩配法式面包片",
+          "source": "新疆番茄煨牛腩配法式面包片.jpg",
+          "orient": "landscape",
+          "full": "full/xinjiang-fanqie-wei-niunan.jpg",
+          "thumb": "thumbs/xinjiang-fanqie-wei-niunan.jpg",
+          "thumb_webp": "thumbs-webp/xinjiang-fanqie-wei-niunan.webp",
+          "full_w": 3000,
+          "full_h": 2001,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4668,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "mujiangzi-jianjiao-ji",
+      "title": "木姜子尖椒鸡",
+      "all_titles": [
+        "木姜子尖椒鸡"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "mujiangzi-jianjiao-ji",
+          "title": "木姜子尖椒鸡",
+          "source": "木姜子尖椒鸡 (2).jpg",
+          "orient": "landscape",
+          "full": "full/mujiangzi-jianjiao-ji.jpg",
+          "thumb": "thumbs/mujiangzi-jianjiao-ji.jpg",
+          "thumb_webp": "thumbs-webp/mujiangzi-jianjiao-ji.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1066,
+          "orig_w": 6190,
+          "orig_h": 4126,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "mujiangzi-ganshao-tijin-xiangyadou",
+      "title": "木姜子干烧蹄筋香芽豆",
+      "all_titles": [
+        "木姜子干烧蹄筋香芽豆"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "mujiangzi-ganshao-tijin-xiangyadou",
+          "title": "木姜子干烧蹄筋香芽豆",
+          "source": "木姜子干烧蹄筋香芽豆.jpg",
+          "orient": "landscape",
+          "full": "full/mujiangzi-ganshao-tijin-xiangyadou.jpg",
+          "thumb": "thumbs/mujiangzi-ganshao-tijin-xiangyadou.jpg",
+          "thumb_webp": "thumbs-webp/mujiangzi-ganshao-tijin-xiangyadou.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "yangzhi-ganlu",
+      "title": "杨枝甘露",
+      "all_titles": [
+        "杨枝甘露"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "甜品，盛在碗中。按站点惯例（雪梨炖银耳等甜汤归菜品）归入菜品，不入饮品。长边 2496，不足 3000。",
+      "images": [
+        {
+          "slug": "yangzhi-ganlu",
+          "title": "杨枝甘露",
+          "source": "杨枝甘露.jpg",
+          "orient": "landscape",
+          "full": "full/yangzhi-ganlu.jpg",
+          "thumb": "thumbs/yangzhi-ganlu.jpg",
+          "thumb_webp": "thumbs-webp/yangzhi-ganlu.webp",
+          "full_w": 2496,
+          "full_h": 1664,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 2496,
+          "orig_h": 1664,
+          "full_capped": true,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "songyexie",
+      "title": "松叶蟹",
+      "all_titles": [
+        "松叶蟹"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与旧作「椒香松叶蟹」是不同摆盘（火锅套系 vs 单盘浇汁），旧作更有张力，两道都保留。",
+      "images": [
+        {
+          "slug": "songyexie",
+          "title": "松叶蟹",
+          "source": "松叶蟹.jpg",
+          "orient": "landscape",
+          "full": "full/songyexie.jpg",
+          "thumb": "thumbs/songyexie.jpg",
+          "thumb_webp": "thumbs-webp/songyexie.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jiaolu-sanpin",
+      "title": "椒卤三拼",
+      "all_titles": [
+        "椒卤三拼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与椒卤双拼、椒卤小青龙拼盘是不同拼盘，分列三组。",
+      "images": [
+        {
+          "slug": "jiaolu-sanpin",
+          "title": "椒卤三拼",
+          "source": "椒卤三拼 (3).jpg",
+          "orient": "landscape",
+          "full": "full/jiaolu-sanpin.jpg",
+          "thumb": "thumbs/jiaolu-sanpin.jpg",
+          "thumb_webp": "thumbs-webp/jiaolu-sanpin.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jiaolu-shuangpin",
+      "title": "椒卤双拼",
+      "all_titles": [
+        "椒卤双拼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "jiaolu-shuangpin",
+          "title": "椒卤双拼",
+          "source": "椒卤双拼 (4).jpg",
+          "orient": "landscape",
+          "full": "full/jiaolu-shuangpin.jpg",
+          "thumb": "thumbs/jiaolu-shuangpin.jpg",
+          "thumb_webp": "thumbs-webp/jiaolu-shuangpin.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 6876,
+          "orig_h": 4584,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jiaolu-xiaoqinglong-pinpan",
+      "title": "椒卤小青龙拼盘",
+      "all_titles": [
+        "椒卤小青龙拼盘"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "jiaolu-xiaoqinglong-pinpan",
+          "title": "椒卤小青龙拼盘",
+          "source": "椒卤小青龙拼盘.jpg",
+          "orient": "landscape",
+          "full": "full/jiaolu-xiaoqinglong-pinpan.jpg",
+          "thumb": "thumbs/jiaolu-xiaoqinglong-pinpan.jpg",
+          "thumb_webp": "thumbs-webp/jiaolu-xiaoqinglong-pinpan.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 6437,
+          "orig_h": 4292,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jiaoxiang-yinsi-bing",
+      "title": "椒香银丝饼",
+      "all_titles": [
+        "椒香银丝饼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "jiaoxiang-yinsi-bing",
+          "title": "椒香银丝饼",
+          "source": "椒香银丝饼.jpg",
+          "orient": "landscape",
+          "full": "full/jiaoxiang-yinsi-bing.jpg",
+          "thumb": "thumbs/jiaoxiang-yinsi-bing.jpg",
+          "thumb_webp": "thumbs-webp/jiaoxiang-yinsi-bing.webp",
+          "full_w": 3000,
+          "full_h": 2002,
+          "thumb_w": 1600,
+          "thumb_h": 1068,
+          "orig_w": 8832,
+          "orig_h": 5894,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "ganlan-dongcai-ban-fuzhu",
+      "title": "橄榄冬菜拌鲜腐竹",
+      "all_titles": [
+        "橄榄冬菜拌鲜腐竹"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "ganlan-dongcai-ban-fuzhu",
+          "title": "橄榄冬菜拌鲜腐竹",
+          "source": "橄榄冬菜拌鲜腐竹 (2).jpg",
+          "orient": "landscape",
+          "full": "full/ganlan-dongcai-ban-fuzhu.jpg",
+          "thumb": "thumbs/ganlan-dongcai-ban-fuzhu.jpg",
+          "thumb_webp": "thumbs-webp/ganlan-dongcai-ban-fuzhu.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "heshui-huanglading",
+      "title": "河水黄辣丁",
+      "all_titles": [
+        "河水黄辣丁"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "原图 9542×6364，建议纳入主页轮播。",
+      "images": [
+        {
+          "slug": "heshui-huanglading",
+          "title": "河水黄辣丁",
+          "source": "河水黄辣丁.jpg",
+          "orient": "landscape",
+          "full": "full/heshui-huanglading.jpg",
+          "thumb": "thumbs/heshui-huanglading.jpg",
+          "thumb_webp": "thumbs-webp/heshui-huanglading.webp",
+          "full_w": 3000,
+          "full_h": 2001,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 9542,
+          "orig_h": 6364,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "youpo-fenzheng-niurou",
+      "title": "油泼粉蒸牛肉",
+      "all_titles": [
+        "油泼粉蒸牛肉"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "youpo-fenzheng-niurou",
+          "title": "油泼粉蒸牛肉",
+          "source": "油泼粉蒸牛肉.jpg",
+          "orient": "landscape",
+          "full": "full/youpo-fenzheng-niurou.jpg",
+          "thumb": "thumbs/youpo-fenzheng-niurou.jpg",
+          "thumb_webp": "thumbs-webp/youpo-fenzheng-niurou.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "qingchao-shishu",
+      "title": "清炒时蔬",
+      "all_titles": [
+        "清炒时蔬"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与「锦绣捞拌时蔬」不是同一道菜。画面较素，长边仅 2033，品质在新图里偏普通，仍作新菜收录。",
+      "images": [
+        {
+          "slug": "qingchao-shishu",
+          "title": "清炒时蔬",
+          "source": "清炒时蔬.jpg",
+          "orient": "landscape",
+          "full": "full/qingchao-shishu.jpg",
+          "thumb": "thumbs/qingchao-shishu.jpg",
+          "thumb_webp": "thumbs-webp/qingchao-shishu.webp",
+          "full_w": 2033,
+          "full_h": 1355,
+          "thumb_w": 1600,
+          "thumb_h": 1066,
+          "orig_w": 2033,
+          "orig_h": 1355,
+          "full_capped": true,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "qiangguo-guaiwei-niuxiaopai",
+      "title": "炝锅怪味牛小排牦牛排",
+      "all_titles": [
+        "炝锅怪味牛小排牦牛排"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "qiangguo-guaiwei-niuxiaopai",
+          "title": "炝锅怪味牛小排牦牛排",
+          "source": "炝锅怪味牛小排牦牛排.jpg",
+          "orient": "landscape",
+          "full": "full/qiangguo-guaiwei-niuxiaopai.jpg",
+          "thumb": "thumbs/qiangguo-guaiwei-niuxiaopai.jpg",
+          "thumb_webp": "thumbs-webp/qiangguo-guaiwei-niuxiaopai.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "tankao-wuhua-xiangboluo",
+      "title": "炭烤五花香菠萝",
+      "all_titles": [
+        "炭烤五花香菠萝"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "竖图。",
+      "images": [
+        {
+          "slug": "tankao-wuhua-xiangboluo",
+          "title": "炭烤五花香菠萝",
+          "source": "炭烤五花香菠萝.jpg",
+          "orient": "portrait",
+          "full": "full/tankao-wuhua-xiangboluo.jpg",
+          "thumb": "thumbs/tankao-wuhua-xiangboluo.jpg",
+          "thumb_webp": "thumbs-webp/tankao-wuhua-xiangboluo.webp",
+          "full_w": 2250,
+          "full_h": 3000,
+          "thumb_w": 1200,
+          "thumb_h": 1600,
+          "orig_w": 3456,
+          "orig_h": 4608,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "shaojiao-ji-zongjun",
+      "title": "烧椒鸡棕菌",
+      "all_titles": [
+        "烧椒鸡棕菌"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "shaojiao-ji-zongjun",
+          "title": "烧椒鸡棕菌",
+          "source": "烧椒鸡棕菌.jpg",
+          "orient": "landscape",
+          "full": "full/shaojiao-ji-zongjun.jpg",
+          "thumb": "thumbs/shaojiao-ji-zongjun.jpg",
+          "thumb_webp": "thumbs-webp/shaojiao-ji-zongjun.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 6830,
+          "orig_h": 4553,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "tianshaobai",
+      "title": "甜烧白",
+      "all_titles": [
+        "甜烧白"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "tianshaobai",
+          "title": "甜烧白",
+          "source": "甜烧白.jpg",
+          "orient": "landscape",
+          "full": "full/tianshaobai.jpg",
+          "thumb": "thumbs/tianshaobai.jpg",
+          "thumb_webp": "thumbs-webp/tianshaobai.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4662,
+          "orig_h": 3108,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "fensi-ganlao-ezhang",
+      "title": "粉丝干捞鹅掌",
+      "all_titles": [
+        "粉丝干捞鹅掌"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "原文件名末尾多一个半边括号，已按菜名去掉。竖图。",
+      "images": [
+        {
+          "slug": "fensi-ganlao-ezhang",
+          "title": "粉丝干捞鹅掌",
+          "source": "粉丝干捞鹅掌).jpg",
+          "orient": "portrait",
+          "full": "full/fensi-ganlao-ezhang.jpg",
+          "thumb": "thumbs/fensi-ganlao-ezhang.jpg",
+          "thumb_webp": "thumbs-webp/fensi-ganlao-ezhang.webp",
+          "full_w": 2002,
+          "full_h": 3000,
+          "thumb_w": 1068,
+          "thumb_h": 1600,
+          "orig_w": 5894,
+          "orig_h": 8832,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "hongtang-shouda-ciba",
+      "title": "红糖手打糍粑",
+      "all_titles": [
+        "红糖手打糍粑"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "画面很好，但长边仅 1200（文件日期 2023-01-04），只能按原尺寸导出，无法提供 3000 大图。",
+      "images": [
+        {
+          "slug": "hongtang-shouda-ciba",
+          "title": "红糖手打糍粑",
+          "source": "红糖手打糍粑.jpg",
+          "orient": "landscape",
+          "full": "full/hongtang-shouda-ciba.jpg",
+          "thumb": "thumbs/hongtang-shouda-ciba.jpg",
+          "thumb_webp": "thumbs-webp/hongtang-shouda-ciba.webp",
+          "full_w": 1200,
+          "full_h": 900,
+          "thumb_w": 1200,
+          "thumb_h": 900,
+          "orig_w": 1200,
+          "orig_h": 900,
+          "full_capped": true,
+          "thumb_capped": true,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "laotan-paojiao-shanduan",
+      "title": "老坛泡椒鳝段",
+      "all_titles": [
+        "老坛泡椒鳝段"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "长边 2000，按原尺寸导出 full。",
+      "images": [
+        {
+          "slug": "laotan-paojiao-shanduan",
+          "title": "老坛泡椒鳝段",
+          "source": "老坛泡椒鳝段.jpg",
+          "orient": "landscape",
+          "full": "full/laotan-paojiao-shanduan.jpg",
+          "thumb": "thumbs/laotan-paojiao-shanduan.jpg",
+          "thumb_webp": "thumbs-webp/laotan-paojiao-shanduan.webp",
+          "full_w": 2000,
+          "full_h": 1500,
+          "thumb_w": 1600,
+          "thumb_h": 1200,
+          "orig_w": 2000,
+          "orig_h": 1500,
+          "full_capped": true,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "laochengdu-fengwei-sanyang",
+      "title": "老成都风味三样",
+      "all_titles": [
+        "老成都风味三样"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "laochengdu-fengwei-sanyang",
+          "title": "老成都风味三样",
+          "source": "老成都风味三样.jpg",
+          "orient": "landscape",
+          "full": "full/laochengdu-fengwei-sanyang.jpg",
+          "thumb": "thumbs/laochengdu-fengwei-sanyang.jpg",
+          "thumb_webp": "thumbs-webp/laochengdu-fengwei-sanyang.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4666,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "laoyingyan-dou-men-huangjun",
+      "title": "老鹰岩豆焖黄菌",
+      "all_titles": [
+        "老鹰岩豆焖黄菌"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "laoyingyan-dou-men-huangjun",
+          "title": "老鹰岩豆焖黄菌",
+          "source": "老鹰岩豆焖黄菌 (4).jpg",
+          "orient": "landscape",
+          "full": "full/laoyingyan-dou-men-huangjun.jpg",
+          "thumb": "thumbs/laoyingyan-dou-men-huangjun.jpg",
+          "thumb_webp": "thumbs-webp/laoyingyan-dou-men-huangjun.webp",
+          "full_w": 3000,
+          "full_h": 2002,
+          "thumb_w": 1600,
+          "thumb_h": 1068,
+          "orig_w": 8832,
+          "orig_h": 5894,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "pa-wandou-dandanmian",
+      "title": "耙豌豆担担面",
+      "all_titles": [
+        "耙豌豆担担面"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "pa-wandou-dandanmian",
+          "title": "耙豌豆担担面",
+          "source": "耙豌豆担担面.jpg",
+          "orient": "landscape",
+          "full": "full/pa-wandou-dandanmian.jpg",
+          "thumb": "thumbs/pa-wandou-dandanmian.jpg",
+          "thumb_webp": "thumbs-webp/pa-wandou-dandanmian.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "feichang-xuewang",
+      "title": "肥肠血旺",
+      "all_titles": [
+        "肥肠炖血旺",
+        "肥肠血旺"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与「肥肠血旺」为同一道菜的两种构图（特写砂锅 / 围一圈小料），合成一组。",
+      "images": [
+        {
+          "slug": "feichang-xuewang-01",
+          "title": "肥肠血旺",
+          "source": "肥肠血旺.jpg",
+          "orient": "landscape",
+          "full": "full/feichang-xuewang-01.jpg",
+          "thumb": "thumbs/feichang-xuewang-01.jpg",
+          "thumb_webp": "thumbs-webp/feichang-xuewang-01.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        },
+        {
+          "slug": "feichang-xuewang-02",
+          "title": "肥肠炖血旺",
+          "source": "肥肠炖血旺.jpg",
+          "orient": "landscape",
+          "full": "full/feichang-xuewang-02.jpg",
+          "thumb": "thumbs/feichang-xuewang-02.jpg",
+          "thumb_webp": "thumbs-webp/feichang-xuewang-02.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "cuipi-chenpi-hongdouci",
+      "title": "脆皮陈皮红豆糍",
+      "all_titles": [
+        "脆皮陈皮红豆糍"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "cuipi-chenpi-hongdouci",
+          "title": "脆皮陈皮红豆糍",
+          "source": "脆皮陈皮红豆糍.jpg",
+          "orient": "landscape",
+          "full": "full/cuipi-chenpi-hongdouci.jpg",
+          "thumb": "thumbs/cuipi-chenpi-hongdouci.jpg",
+          "thumb_webp": "thumbs-webp/cuipi-chenpi-hongdouci.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "larou-paigu",
+      "title": "腊肉排骨",
+      "all_titles": [
+        "腊肉排骨"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与旧作「农家腊肉」「腊肉香肠拼盘」「粉蒸排骨」都不是同一道菜，全部保留。",
+      "images": [
+        {
+          "slug": "larou-paigu",
+          "title": "腊肉排骨",
+          "source": "腊肉排骨.jpg",
+          "orient": "landscape",
+          "full": "full/larou-paigu.jpg",
+          "thumb": "thumbs/larou-paigu.jpg",
+          "thumb_webp": "thumbs-webp/larou-paigu.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "moli-naidong-zhuyanwo",
+      "title": "茉莉奶冻竹燕窝",
+      "all_titles": [
+        "茉莉奶冻竹燕窝"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "甜品，按惯例归菜品。",
+      "images": [
+        {
+          "slug": "moli-naidong-zhuyanwo",
+          "title": "茉莉奶冻竹燕窝",
+          "source": "茉莉奶冻竹燕窝.jpg",
+          "orient": "landscape",
+          "full": "full/moli-naidong-zhuyanwo.jpg",
+          "thumb": "thumbs/moli-naidong-zhuyanwo.jpg",
+          "thumb_webp": "thumbs-webp/moli-naidong-zhuyanwo.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 6722,
+          "orig_h": 4481,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "chakao-yinxueyu",
+      "title": "茶烤银鳕鱼",
+      "all_titles": [
+        "茶烤银鳕鱼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "喷枪收尾，画面很强，但长边仅 1200（文件日期 2023-01-04），只能按原尺寸导出。",
+      "images": [
+        {
+          "slug": "chakao-yinxueyu",
+          "title": "茶烤银鳕鱼",
+          "source": "茶烤银鳕鱼.jpg",
+          "orient": "landscape",
+          "full": "full/chakao-yinxueyu.jpg",
+          "thumb": "thumbs/chakao-yinxueyu.jpg",
+          "thumb_webp": "thumbs-webp/chakao-yinxueyu.webp",
+          "full_w": 1200,
+          "full_h": 900,
+          "thumb_w": 1200,
+          "thumb_h": 900,
+          "orig_w": 1200,
+          "orig_h": 900,
+          "full_capped": true,
+          "thumb_capped": true,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "tengjiao-qingxian-qiaokeyu",
+      "title": "藤椒清鲜翘壳鱼",
+      "all_titles": [
+        "藤椒清鲜翘壳鱼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "tengjiao-qingxian-qiaokeyu",
+          "title": "藤椒清鲜翘壳鱼",
+          "source": "藤椒清鲜翘壳鱼.jpg",
+          "orient": "landscape",
+          "full": "full/tengjiao-qingxian-qiaokeyu.jpg",
+          "thumb": "thumbs/tengjiao-qingxian-qiaokeyu.jpg",
+          "thumb_webp": "thumbs-webp/tengjiao-qingxian-qiaokeyu.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "tengjiao-mangguo-shumei-meigui",
+      "title": "藤椒芒果树莓玫瑰",
+      "all_titles": [
+        "藤椒芒果树莓玫瑰"
+      ],
+      "category": "饮品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "高杯、干冰烟雾、花饰，按画面归入饮品。长边仅 1200，只能按原尺寸导出。",
+      "images": [
+        {
+          "slug": "tengjiao-mangguo-shumei-meigui",
+          "title": "藤椒芒果树莓玫瑰",
+          "source": "藤椒芒果树莓玫瑰.jpg",
+          "orient": "landscape",
+          "full": "full/tengjiao-mangguo-shumei-meigui.jpg",
+          "thumb": "thumbs/tengjiao-mangguo-shumei-meigui.jpg",
+          "thumb_webp": "thumbs-webp/tengjiao-mangguo-shumei-meigui.webp",
+          "full_w": 1200,
+          "full_h": 900,
+          "thumb_w": 1200,
+          "thumb_h": 900,
+          "orig_w": 1200,
+          "orig_h": 900,
+          "full_capped": true,
+          "thumb_capped": true,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "zhepi-ercaisi",
+      "title": "蜇皮儿菜丝",
+      "all_titles": [
+        "蜇皮儿菜丝"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "zhepi-ercaisi",
+          "title": "蜇皮儿菜丝",
+          "source": "蜇皮儿菜丝.jpg",
+          "orient": "landscape",
+          "full": "full/zhepi-ercaisi.jpg",
+          "thumb": "thumbs/zhepi-ercaisi.jpg",
+          "thumb_webp": "thumbs-webp/zhepi-ercaisi.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "midou-yaoguo-ban-jiunian-baihe",
+      "title": "蜜豆腰果拌九年百合",
+      "all_titles": [
+        "蜜豆腰果拌九年百合"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "midou-yaoguo-ban-jiunian-baihe",
+          "title": "蜜豆腰果拌九年百合",
+          "source": "蜜豆腰果拌九年百合.jpg",
+          "orient": "landscape",
+          "full": "full/midou-yaoguo-ban-jiunian-baihe.jpg",
+          "thumb": "thumbs/midou-yaoguo-ban-jiunian-baihe.jpg",
+          "thumb_webp": "thumbs-webp/midou-yaoguo-ban-jiunian-baihe.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "chixiang-xiaoniujian",
+      "title": "豉香小牛腱",
+      "all_titles": [
+        "豉香小牛腱"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "chixiang-xiaoniujian",
+          "title": "豉香小牛腱",
+          "source": "豉香小牛腱.jpg",
+          "orient": "landscape",
+          "full": "full/chixiang-xiaoniujian.jpg",
+          "thumb": "thumbs/chixiang-xiaoniujian.jpg",
+          "thumb_webp": "thumbs-webp/chixiang-xiaoniujian.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "gongjiao-lu-zhuer",
+      "title": "贡椒卤猪耳",
+      "all_titles": [
+        "贡椒卤猪耳"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与「2026版贡椒乳鸽」不是同一道菜。",
+      "images": [
+        {
+          "slug": "gongjiao-lu-zhuer",
+          "title": "贡椒卤猪耳",
+          "source": "贡椒卤猪耳.jpg",
+          "orient": "landscape",
+          "full": "full/gongjiao-lu-zhuer.jpg",
+          "thumb": "thumbs/gongjiao-lu-zhuer.jpg",
+          "thumb_webp": "thumbs-webp/gongjiao-lu-zhuer.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "qionghai-mixia-yabai",
+      "title": "邛海米虾芽白",
+      "all_titles": [
+        "邛海米虾芽白"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "qionghai-mixia-yabai",
+          "title": "邛海米虾芽白",
+          "source": "邛海米虾芽白 (2).jpg",
+          "orient": "landscape",
+          "full": "full/qionghai-mixia-yabai.jpg",
+          "thumb": "thumbs/qionghai-mixia-yabai.jpg",
+          "thumb_webp": "thumbs-webp/qionghai-mixia-yabai.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "suancai-yanzhiyu",
+      "title": "酸菜胭脂鱼",
+      "all_titles": [
+        "酸菜胭脂鱼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "suancai-yanzhiyu",
+          "title": "酸菜胭脂鱼",
+          "source": "酸菜胭脂鱼.jpg",
+          "orient": "landscape",
+          "full": "full/suancai-yanzhiyu.jpg",
+          "thumb": "thumbs/suancai-yanzhiyu.jpg",
+          "thumb_webp": "thumbs-webp/suancai-yanzhiyu.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "suanla-douhua-zhuyanwo",
+      "title": "酸辣豆花竹燕窝",
+      "all_titles": [
+        "酸辣豆花竹燕窝"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "原文件名「竹燕窝」后有空格，已去掉。",
+      "images": [
+        {
+          "slug": "suanla-douhua-zhuyanwo",
+          "title": "酸辣豆花竹燕窝",
+          "source": "酸辣豆花竹燕窝 .jpg",
+          "orient": "landscape",
+          "full": "full/suanla-douhua-zhuyanwo.jpg",
+          "thumb": "thumbs/suanla-douhua-zhuyanwo.jpg",
+          "thumb_webp": "thumbs-webp/suanla-douhua-zhuyanwo.webp",
+          "full_w": 3000,
+          "full_h": 1999,
+          "thumb_w": 1600,
+          "thumb_h": 1066,
+          "orig_w": 4682,
+          "orig_h": 3120,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "suanla-douhua-yuci",
+      "title": "酸辣豆花鱼刺",
+      "all_titles": [
+        "酸辣豆花鱼刺"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "suanla-douhua-yuci",
+          "title": "酸辣豆花鱼刺",
+          "source": "酸辣豆花鱼刺.jpg",
+          "orient": "landscape",
+          "full": "full/suanla-douhua-yuci.jpg",
+          "thumb": "thumbs/suanla-douhua-yuci.jpg",
+          "thumb_webp": "thumbs-webp/suanla-douhua-yuci.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "suanla-yazhang",
+      "title": "酸辣鸭掌",
+      "all_titles": [
+        "酸辣鸭掌"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "suanla-yazhang",
+          "title": "酸辣鸭掌",
+          "source": "酸辣鸭掌.jpg",
+          "orient": "landscape",
+          "full": "full/suanla-yazhang.jpg",
+          "thumb": "thumbs/suanla-yazhang.jpg",
+          "thumb_webp": "thumbs-webp/suanla-yazhang.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jinsi-niurou-feiyi-pidan",
+      "title": "金丝牛肉非遗皮蛋",
+      "all_titles": [
+        "金丝牛肉非遗皮蛋"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "jinsi-niurou-feiyi-pidan",
+          "title": "金丝牛肉非遗皮蛋",
+          "source": "金丝牛肉非遗皮蛋.jpg",
+          "orient": "landscape",
+          "full": "full/jinsi-niurou-feiyi-pidan.jpg",
+          "thumb": "thumbs/jinsi-niurou-feiyi-pidan.jpg",
+          "thumb_webp": "thumbs-webp/jinsi-niurou-feiyi-pidan.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 3500,
+          "orig_h": 2333,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jiner-taojiao-dun-xiangguo",
+      "title": "金耳桃胶炖香果",
+      "all_titles": [
+        "金耳桃胶炖香果"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "甜品，按惯例归菜品。",
+      "images": [
+        {
+          "slug": "jiner-taojiao-dun-xiangguo",
+          "title": "金耳桃胶炖香果",
+          "source": "金耳桃胶炖香果.jpg",
+          "orient": "landscape",
+          "full": "full/jiner-taojiao-dun-xiangguo.jpg",
+          "thumb": "thumbs/jiner-taojiao-dun-xiangguo.jpg",
+          "thumb_webp": "thumbs-webp/jiner-taojiao-dun-xiangguo.webp",
+          "full_w": 3000,
+          "full_h": 2002,
+          "thumb_w": 1600,
+          "thumb_h": 1068,
+          "orig_w": 7000,
+          "orig_h": 4671,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "yinxing-caitou",
+      "title": "银杏菜头",
+      "all_titles": [
+        "银杏菜头"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "yinxing-caitou",
+          "title": "银杏菜头",
+          "source": "银杏菜头.jpg",
+          "orient": "landscape",
+          "full": "full/yinxing-caitou.jpg",
+          "thumb": "thumbs/yinxing-caitou.jpg",
+          "thumb_webp": "thumbs-webp/yinxing-caitou.webp",
+          "full_w": 3000,
+          "full_h": 2250,
+          "thumb_w": 1600,
+          "thumb_h": 1200,
+          "orig_w": 4608,
+          "orig_h": 3456,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "guoba-reliangfen",
+      "title": "锅巴热凉粉",
+      "all_titles": [
+        "锅巴热凉粉"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与旧作「青椒凉粉」不是同一道菜。长边仅 1200，只能按原尺寸导出。",
+      "images": [
+        {
+          "slug": "guoba-reliangfen",
+          "title": "锅巴热凉粉",
+          "source": "锅巴热凉粉.jpg",
+          "orient": "landscape",
+          "full": "full/guoba-reliangfen.jpg",
+          "thumb": "thumbs/guoba-reliangfen.jpg",
+          "thumb_webp": "thumbs-webp/guoba-reliangfen.webp",
+          "full_w": 1200,
+          "full_h": 900,
+          "thumb_w": 1200,
+          "thumb_h": 900,
+          "orig_w": 1200,
+          "orig_h": 900,
+          "full_capped": true,
+          "thumb_capped": true,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "qingjiao-daipi-niupai-men-luobo",
+      "title": "青椒带皮牛排焖高山萝卜",
+      "all_titles": [
+        "青椒带皮牛排焖高山萝卜"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "qingjiao-daipi-niupai-men-luobo",
+          "title": "青椒带皮牛排焖高山萝卜",
+          "source": "青椒带皮牛排焖高山萝卜.jpg",
+          "orient": "landscape",
+          "full": "full/qingjiao-daipi-niupai-men-luobo.jpg",
+          "thumb": "thumbs/qingjiao-daipi-niupai-men-luobo.jpg",
+          "thumb_webp": "thumbs-webp/qingjiao-daipi-niupai-men-luobo.webp",
+          "full_w": 3000,
+          "full_h": 2250,
+          "thumb_w": 1600,
+          "thumb_h": 1200,
+          "orig_w": 4608,
+          "orig_h": 3456,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "feiyi-dongcai-niurouli-chaofan",
+      "title": "非遗冬菜牛肉粒炒饭",
+      "all_titles": [
+        "非遗冬菜牛肉粒炒饭"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "feiyi-dongcai-niurouli-chaofan",
+          "title": "非遗冬菜牛肉粒炒饭",
+          "source": "非遗冬菜牛肉粒炒饭.jpg",
+          "orient": "landscape",
+          "full": "full/feiyi-dongcai-niurouli-chaofan.jpg",
+          "thumb": "thumbs/feiyi-dongcai-niurouli-chaofan.jpg",
+          "thumb_webp": "thumbs-webp/feiyi-dongcai-niurouli-chaofan.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1066,
+          "orig_w": 4000,
+          "orig_h": 2666,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "feiyi-jiangluobo-zhusun-bao-laoya",
+      "title": "非遗酱萝卜竹荪鲜菌煲老鸭",
+      "all_titles": [
+        "非遗酱萝卜竹荪鲜菌煲老鸭"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "feiyi-jiangluobo-zhusun-bao-laoya",
+          "title": "非遗酱萝卜竹荪鲜菌煲老鸭",
+          "source": "非遗酱萝卜竹荪鲜菌煲老鸭.jpg",
+          "orient": "landscape",
+          "full": "full/feiyi-jiangluobo-zhusun-bao-laoya.jpg",
+          "thumb": "thumbs/feiyi-jiangluobo-zhusun-bao-laoya.jpg",
+          "thumb_webp": "thumbs-webp/feiyi-jiangluobo-zhusun-bao-laoya.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7008,
+          "orig_h": 4672,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "guanpai-yanzheng-sanyang",
+      "title": "馆派燕蒸三样",
+      "all_titles": [
+        "馆派燕蒸三样"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "guanpai-yanzheng-sanyang",
+          "title": "馆派燕蒸三样",
+          "source": "馆派燕蒸三样.jpg",
+          "orient": "landscape",
+          "full": "full/guanpai-yanzheng-sanyang.jpg",
+          "thumb": "thumbs/guanpai-yanzheng-sanyang.jpg",
+          "thumb_webp": "thumbs-webp/guanpai-yanzheng-sanyang.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 6862,
+          "orig_h": 4575,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "guanpai-mala-jiange-ji",
+      "title": "馆派麻辣剑阁鸡",
+      "all_titles": [
+        "馆派麻辣剑阁鸡"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "guanpai-mala-jiange-ji",
+          "title": "馆派麻辣剑阁鸡",
+          "source": "馆派麻辣剑阁鸡.jpg",
+          "orient": "landscape",
+          "full": "full/guanpai-mala-jiange-ji.jpg",
+          "thumb": "thumbs/guanpai-mala-jiange-ji.jpg",
+          "thumb_webp": "thumbs-webp/guanpai-mala-jiange-ji.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "xiangchang",
+      "title": "香肠",
+      "all_titles": [
+        "香肠"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与旧作「腊肉香肠拼盘」不同（仅蒸笼香肠 vs 腊肉香肠拼盘），两道都保留。",
+      "images": [
+        {
+          "slug": "xiangchang",
+          "title": "香肠",
+          "source": "香肠.jpg",
+          "orient": "landscape",
+          "full": "full/xiangchang.jpg",
+          "thumb": "thumbs/xiangchang.jpg",
+          "thumb_webp": "thumbs-webp/xiangchang.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4662,
+          "orig_h": 3108,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "yudoujiang-zhu-shishu",
+      "title": "鱼豆浆煮时蔬",
+      "all_titles": [
+        "鱼豆浆煮时蔬"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "与旧作「鱼豆浆花胶」不是同一道菜，两道都保留。",
+      "images": [
+        {
+          "slug": "yudoujiang-zhu-shishu",
+          "title": "鱼豆浆煮时蔬",
+          "source": "鱼豆浆煮时蔬.jpg",
+          "orient": "landscape",
+          "full": "full/yudoujiang-zhu-shishu.jpg",
+          "thumb": "thumbs/yudoujiang-zhu-shishu.jpg",
+          "thumb_webp": "thumbs-webp/yudoujiang-zhu-shishu.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "yuyue-longmen",
+      "title": "鱼跃龙门",
+      "all_titles": [
+        "鱼跃龙门"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "yuyue-longmen",
+          "title": "鱼跃龙门",
+          "source": "鱼跃龙门.jpg",
+          "orient": "landscape",
+          "full": "full/yuyue-longmen.jpg",
+          "thumb": "thumbs/yuyue-longmen.jpg",
+          "thumb_webp": "thumbs-webp/yuyue-longmen.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "yulazi-men-guiyu",
+      "title": "鱼辣子焖桂鱼配老面开花大馒头",
+      "all_titles": [
+        "鱼辣子焖桂鱼配老面开花大馒头"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "构图接近旧作「鱼辣子焖江团配老面开花大馒头」，但文件名是桂鱼不是江团，按文件名作为新作品收录，旧作保留。若确认是同一道菜的新拍，可再决定是否合并。",
+      "images": [
+        {
+          "slug": "yulazi-men-guiyu",
+          "title": "鱼辣子焖桂鱼配老面开花大馒头",
+          "source": "鱼辣子焖桂鱼配老面开花大馒头.jpg",
+          "orient": "landscape",
+          "full": "full/yulazi-men-guiyu.jpg",
+          "thumb": "thumbs/yulazi-men-guiyu.jpg",
+          "thumb_webp": "thumbs-webp/yulazi-men-guiyu.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "xianjiao-taoren-xiaohualuo",
+      "title": "鲜椒桃仁小花螺",
+      "all_titles": [
+        "鲜椒桃仁小花螺"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "xianjiao-taoren-xiaohualuo",
+          "title": "鲜椒桃仁小花螺",
+          "source": "鲜椒桃仁小花螺.jpg",
+          "orient": "landscape",
+          "full": "full/xianjiao-taoren-xiaohualuo.jpg",
+          "thumb": "thumbs/xianjiao-taoren-xiaohualuo.jpg",
+          "thumb_webp": "thumbs-webp/xianjiao-taoren-xiaohualuo.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4992,
+          "orig_h": 3328,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "jidouhua",
+      "title": "鸡豆花",
+      "all_titles": [
+        "鸡豆花"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "jidouhua",
+          "title": "鸡豆花",
+          "source": "鸡豆花.jpg",
+          "orient": "landscape",
+          "full": "full/jidouhua.jpg",
+          "thumb": "thumbs/jidouhua.jpg",
+          "thumb_webp": "thumbs-webp/jidouhua.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 7000,
+          "orig_h": 4667,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "egan",
+      "title": "鹅肝",
+      "all_titles": [
+        "鹅肝"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "去接尾序号。喷枪收尾，画面好，但长边仅 1200（文件日期 2023-01-04），只能按原尺寸导出。",
+      "images": [
+        {
+          "slug": "egan",
+          "title": "鹅肝",
+          "source": "鹅肝2.jpg",
+          "orient": "landscape",
+          "full": "full/egan.jpg",
+          "thumb": "thumbs/egan.jpg",
+          "thumb_webp": "thumbs-webp/egan.webp",
+          "full_w": 1200,
+          "full_h": 900,
+          "thumb_w": 1200,
+          "thumb_h": 900,
+          "orig_w": 1200,
+          "orig_h": 900,
+          "full_capped": true,
+          "thumb_capped": true,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "mala-dengying-yupian",
+      "title": "麻辣灯影鱼片",
+      "all_titles": [
+        "麻辣灯影鱼片"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "",
+      "images": [
+        {
+          "slug": "mala-dengying-yupian",
+          "title": "麻辣灯影鱼片",
+          "source": "麻辣灯影鱼片.jpg",
+          "orient": "landscape",
+          "full": "full/mala-dengying-yupian.jpg",
+          "thumb": "thumbs/mala-dengying-yupian.jpg",
+          "thumb_webp": "thumbs-webp/mala-dengying-yupian.webp",
+          "full_w": 3000,
+          "full_h": 2000,
+          "thumb_w": 1600,
+          "thumb_h": 1067,
+          "orig_w": 4338,
+          "orig_h": 2892,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "id": "heisonglu-men-baoyu",
+      "title": "黑松露焖鲍鱼",
+      "all_titles": [
+        "黑松露焖鲍鱼"
+      ],
+      "category": "菜品",
+      "status": "new",
+      "existing_work_id": null,
+      "notes": "原图 8832×5894，建议纳入主页轮播。",
+      "images": [
+        {
+          "slug": "heisonglu-men-baoyu",
+          "title": "黑松露焖鲍鱼",
+          "source": "黑松露焖鲍鱼.jpg",
+          "orient": "landscape",
+          "full": "full/heisonglu-men-baoyu.jpg",
+          "thumb": "thumbs/heisonglu-men-baoyu.jpg",
+          "thumb_webp": "thumbs-webp/heisonglu-men-baoyu.webp",
+          "full_w": 3000,
+          "full_h": 2002,
+          "thumb_w": 1600,
+          "thumb_h": 1068,
+          "orig_w": 8832,
+          "orig_h": 5894,
+          "full_capped": false,
+          "thumb_capped": false,
+          "status": "new"
         }
       ]
     }
