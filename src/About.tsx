@@ -1,285 +1,398 @@
-import { useEffect, useId, useRef, useState } from "react";
-import { EMAIL, MAILTO } from "./asset";
-import { deskStills, skills, socials, software } from "./content";
-import { SkillIcon, SoftIcon } from "./icons";
+import { useEffect, useRef, useState } from "react";
+import { SlideControls, useCarousel, pad } from "./Carousel";
+import { deskStills, skills, software, works } from "./content";
+import { asset } from "./asset";
+import { usePrefersReducedMotion } from "./ui";
 import { Link } from "./router";
-import "./cv.css";
+import { Arrow, Contact } from "./SiteHeader";
 
-const packageMail = `mailto:${EMAIL}?subject=${encodeURIComponent("打包咨询")}`;
-const singleMail = `mailto:${EMAIL}?subject=${encodeURIComponent("单点咨询")}`;
-
-const softIcon: Record<string, string> = {
-  "DaVinci Resolve": "resolve",
-  "Adobe After Effects": "ae",
-  CapCut: "capcut",
-  "Adobe Premiere Pro": "pr",
-  "Final Cut Pro": "fcp",
-  "Adobe Photoshop": "ps",
-  "AI 工具": "ai",
-};
-
-const skillIcon = ["photo", "edit", "grade", "ai", "film", "direct", "event", "short"] as const;
-
-const links = [
-  { to: "/", label: "Home | 主页" },
-  { to: "/portfolio", label: "Portfolio | 作品集" },
-  { to: "/about", label: "About | 关于我", current: true },
+const experience = [
+  {
+    id: "nantang",
+    period: "2021.07 – 至今",
+    company: "四川荟东方餐饮集团有限公司（南堂馆）",
+    role: "摄影摄像师",
+    body: "负责 14 家门店、200 余道菜品的主视觉与视频拍摄，统一品牌影像风格。主导两支十五周年宣传片，从分镜到剪辑调色独立完成，参与集团纪录片拍摄。",
+  },
+  {
+    id: "hotel",
+    period: "2020.07 – 2021.07",
+    company: "成都七一世外桃源酒店管理有限公司",
+    role: "企划专员",
+    body: "拍摄、制作酒店产品图和短视频，负责活动文案与新媒体运营。",
+  },
+  {
+    id: "vr",
+    period: "2017.06 – 2020.01",
+    company: "未来之窗科技有限公司",
+    role: "摄影摄像",
+    body: "拍摄和制作酒店 VR 全景图，发布至百度地图、携程和飞猪。",
+  },
 ];
 
-function useCopy(value: string) {
-  const [copied, setCopied] = useState(false);
-  const timer = useRef(0);
-  useEffect(() => () => window.clearTimeout(timer.current), []);
-  const copy = async () => {
-    try {
-      await navigator.clipboard.writeText(value);
-      setCopied(true);
-      window.clearTimeout(timer.current);
-      timer.current = window.setTimeout(() => setCopied(false), 1600);
-    } catch {
-      setCopied(false);
-    }
-  };
-  return { copied, copy };
-}
+const directions = [
+  {
+    name: "美食摄影",
+    en: "Food photography",
+    still: "food-set",
+    video: true,
+    title: "留住刚出锅的那一刻",
+    note: "红盘、花椒和金黄的乳鸽。让光落在表皮上，拍出刚出锅的酥脆。",
+    cover: "gongjiao-ruge",
+    to: "/work/photo/gongjiao-ruge",
+    cta: "看贡椒乳鸽",
+  },
+  {
+    name: "导演策划",
+    en: "Film direction",
+    still: "rimlight",
+    video: true,
+    title: "跟着厨师的手走",
+    note: "从磨青花椒到端上桌，把一道菜的工序拆成分镜，拍下手艺和做菜的人。",
+    cover: "shougong-mo-qinghuajiao",
+    to: "/portfolio#scenes",
+    cta: "看后厨现场",
+  },
+  {
+    name: "剪辑调色",
+    en: "Post-production",
+    still: "davinci/02-side",
+    video: false,
+    title: "让火候留在颜色里",
+    note: "在达芬奇里剪辑、调色，保留食材与灶火的层次，输出 4K HDR 影片。",
+    cover: "lianzi-haishen-penhuo",
+    to: "/portfolio#films",
+    cta: "看影片",
+  },
+];
 
-export function About() {
-  const [theme, setTheme] = useState<"light" | "dark">("light");
-  const [menu, setMenu] = useState(false);
-  const [compact, setCompact] = useState(false);
-  const [query, setQuery] = useState("");
-  const searchRef = useRef<HTMLDialogElement>(null);
-  const searchId = useId();
-
-  const catalog = [
-    ...software.map((item) => ({ id: `soft-${item.name}`, label: `${item.zh} ${item.name}`, text: item.body })),
-    ...skills.map((item) => ({ id: `skill-${item.en}`, label: `${item.zh} ${item.en}`, text: item.body })),
-    ...socials.map((item) => ({ id: `social-${item.label}`, label: item.label, text: item.value })),
-    { id: "contact", label: "邮箱", text: EMAIL },
-  ];
-  const found = query.trim()
-    ? catalog.filter((item) => `${item.label} ${item.text}`.toLowerCase().includes(query.trim().toLowerCase()))
-    : catalog;
-
+function MotionPortrait({ scene }: { scene: (typeof directions)[number] }) {
+  const reduce = usePrefersReducedMotion();
+  const video = useRef<HTMLVideoElement>(null);
+  const [paused, setPaused] = useState(reduce);
+  const [playing, setPlaying] = useState(false);
+  const [visible, setVisible] = useState(true);
+  const path = asset(`assets/character/${scene.still}`);
   useEffect(() => {
-    const onScroll = () => setCompact(window.scrollY > 40);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  const jump = (id: string) => {
-    searchRef.current?.close();
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "center" });
-  };
+    const el = video.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [scene]);
+  useEffect(() => setPaused(reduce), [reduce]);
+  useEffect(() => {
+    const el = video.current;
+    if (!el) return;
+    if (paused || !visible) el.pause();
+    else el.play().catch(() => setPlaying(false));
+  }, [scene, paused, visible]);
 
   return (
-    <div className="cv" data-theme={theme}>
-      <header className={`cv-header${compact ? " is-compact" : ""}`}>
-        <Link className="cv-brand" to="/">
-          灵活的左撇子
-        </Link>
-        <nav className="cv-nav" aria-label="主导航">
-          {links.map((link) => (
-            <Link key={link.to} to={link.to} aria-current={link.current ? "page" : undefined}>
-              {link.label}
-            </Link>
-          ))}
-        </nav>
-        <div className="cv-tools">
-          <button
-            type="button"
-            className="cv-icon-btn"
-            aria-label={theme === "light" ? "切换到深色" : "切换到浅色"}
-            onClick={() => setTheme((value) => (value === "light" ? "dark" : "light"))}
-          >
-            <SunIcon />
-          </button>
-          <button type="button" className="cv-icon-btn" aria-label="搜索" onClick={() => searchRef.current?.showModal()}>
-            <SearchIcon />
-          </button>
-          <button
-            type="button"
-            className="cv-menu"
-            aria-expanded={menu}
-            aria-label={menu ? "关闭菜单" : "打开菜单"}
-            onClick={() => setMenu((value) => !value)}
-          >
-            {menu ? "关闭" : "Menu"}
-            <i />
-          </button>
-        </div>
-      </header>
-      {menu ? (
-        <nav className="cv-sheet" aria-label="主导航">
-          {links.map((link) => (
-            <Link key={link.to} to={link.to} onClick={() => setMenu(false)}>
-              {link.label}
-            </Link>
-          ))}
-        </nav>
-      ) : null}
-
-      <main className="cv-main" id="about">
-        <div className="cv-wrap">
-          <div className="cv-spacer" />
-          <div className="cv-card">
-            <div className="cv-photos">
-              {deskStills.map((still) => (
-                <figure key={still.id} data-still={still.id}>
-                  <picture>
-                    <source srcSet={still.webp} type="image/webp" />
-                    <img src={still.jpg} alt={still.alt} width={864} height={1152} />
-                  </picture>
-                </figure>
-              ))}
-            </div>
-            <div className="cv-copy">
-              <h1 className="cv-name">
-                <span className="cv-name-zh">沈现周</span>
-                <span className="cv-name-en">/shenxianzhou</span>
-              </h1>
-              <p className="cv-meta">33 years / Chengdu / 成都</p>
-              <p className="cv-bio">
-                成都美食摄影师与导演，影像工作约九年。独立完成宣传片从策划、分镜、拍摄到剪辑调色的全流程，服务餐饮品牌的菜品主视觉与动态影像。
-              </p>
-              <div className="cv-rule" />
-              <h2 className="cv-h2">使用软件&amp;Use Soft</h2>
-              <ul className="cv-grid">
-                {software.map((item) => (
-                  <li key={item.name} id={`soft-${item.name}`}>
-                    <span className="cv-ico">
-                      <SoftIcon id={softIcon[item.name] ?? "ai"} />
-                    </span>
-                    <h3>{item.name}</h3>
-                    <p>{item.name.includes(item.zh) ? item.body : `${item.zh}。${item.body}`}</p>
-                  </li>
-                ))}
-              </ul>
-              <h2 className="cv-h2">我的技能&amp;My skills</h2>
-              <ul className="cv-grid">
-                {skills.map((item, index) => (
-                  <li key={item.en} id={`skill-${item.en}`}>
-                    <span className="cv-ico">
-                      <SkillIcon id={skillIcon[index] ?? "short"} />
-                    </span>
-                    <h3>
-                      {item.zh} | {item.en}
-                    </h3>
-                    <p>{item.body}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div className="cv-collab" id="contact">
-          <div>
-            <p className="cv-line">想要与我合作？</p>
-            <p className="cv-line2">请联系我</p>
-          </div>
-          <a className="cv-call" href={MAILTO}>
-            写信
-          </a>
-        </div>
-        <p className="cv-modes">
-          <a href={packageMail}>打包</a>
-          <a href={singleMail}>单点</a>
-        </p>
-
-        <ul className="cv-socials">
-          {socials.map((item) => (
-            <Social key={item.label} label={item.label} value={item.value} />
-          ))}
-          <li id="social-邮箱">
-            <h3>邮箱</h3>
-            <a href={MAILTO}>{EMAIL}</a>
-            <MailButton />
-          </li>
-        </ul>
-        <p className="cv-foot">灵活的左撇子</p>
-      </main>
-
-      <button type="button" className="cv-top" aria-label="回到顶部" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
-        ↑
-      </button>
-
-      <dialog className="cv-search" ref={searchRef} aria-labelledby={searchId} onClose={() => setQuery("")}>
-        <h2 id={searchId} className="cv-h2">
-          搜索
-        </h2>
-        <input
-          autoFocus
-          value={query}
-          placeholder="软件、技能或联系方式"
-          onChange={(event) => setQuery(event.target.value)}
-        />
-        {found.length ? (
-          <ul>
-            {found.map((item) => (
-              <li key={item.id}>
-                <button type="button" onClick={() => jump(item.id)}>
-                  {item.label}
-                </button>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="cv-empty">没有匹配</p>
+    <div className="motion-scene" data-scene={scene.still}>
+      <div className="motion-image" key={scene.still}>
+        <img src={path + ".jpg"} alt="沈现周的数字形象" fetchPriority="high" />
+        {scene.video && (
+          <video
+            ref={video}
+            src={path + ".mp4"}
+            poster={path + ".jpg"}
+            preload="none"
+            playsInline
+            muted
+            loop
+            aria-hidden
+            onPlay={() => setPlaying(true)}
+            onPause={() => setPlaying(false)}
+          />
         )}
-        <button type="button" onClick={() => searchRef.current?.close()}>
-          关闭
+      </div>
+      {scene.video && (
+        <button
+          className="motion-toggle"
+          aria-label={playing ? "暂停人物动画" : "播放人物动画"}
+          onClick={() => {
+            if (playing) setPaused(true);
+            else {
+              setPaused(false);
+              video.current?.play().catch(() => setPlaying(false));
+            }
+          }}
+        >
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden>
+            <path d={playing ? "M2 1h3v10H2zM7 1h3v10H7z" : "M2 1 11 6 2 11Z"} />
+          </svg>
+          {playing ? "暂停" : "播放"}
         </button>
-      </dialog>
+      )}
     </div>
   );
 }
 
-function Social({ label, value }: { label: string; value: string }) {
-  const { copied, copy } = useCopy(value);
+function ProfileHero() {
+  const { index, select, swipe } = useCarousel(directions.length);
+  const focus = directions[index];
+  const cover = works.find((work) => work.id === focus.cover)?.images[0];
   return (
-    <li id={`social-${label}`}>
-      <h3>{label}</h3>
-      <p>{value}</p>
-      <button type="button" className="cv-round" aria-label={copied ? `${label}已复制` : `复制${label}`} onClick={() => void copy()}>
-        <CopyIcon />
-      </button>
-    </li>
+    <section className="profile-hero" {...swipe}>
+      <MotionPortrait scene={focus} />
+      <div className="profile-copy">
+        <p className="eyebrow">
+          关于我 <span>/</span> BEHIND THE LENS
+        </p>
+        <h1>
+          沈现周<em>Shen Xianzhou.</em>
+        </h1>
+        <p className="intro">
+          我是灵活的左撇子，一名常驻成都的美食摄影师与导演。
+          <br />
+          我拍餐桌上的川菜，也拍后厨里的手艺。
+        </p>
+        <div className="direction-switch" role="group" aria-label="创作方向">
+          {directions.map((dir, n) => (
+            <button key={dir.name} aria-pressed={index === n} onClick={() => select(n)}>
+              {dir.name}
+              <sup>{pad(n + 1)}</sup>
+            </button>
+          ))}
+        </div>
+        <div aria-live="polite">
+          <Link key={focus.name} className="case" to={focus.to}>
+            <div>
+              <small>{focus.en}</small>
+              <h2>{focus.title}</h2>
+              <p>{focus.note}</p>
+              <span>
+                {focus.cta} <Arrow direction="out" />
+              </span>
+            </div>
+            {cover && <img src={cover.thumbWebp} alt={cover.title} />}
+          </Link>
+        </div>
+        <div className="profile-meta">
+          <span>33 岁　/　成都 · 中国</span>
+          <a href="#studio">
+            走进工作室 <Arrow />
+          </a>
+        </div>
+      </div>
+    </section>
   );
 }
 
-function MailButton() {
-  const { copied, copy } = useCopy(EMAIL);
+const stages = [
+  {
+    name: "分镜策划",
+    body: "动筷子之前，先跟主厨聊聊这道菜。什么时刻最值得拍？是掀开蒸笼，还是热油浇上青花椒的那一秒？",
+  },
+  {
+    name: "拍摄现场",
+    body: "用 Sony A7M4 拍摄菜品与后厨。先把光线和机位定好，等厨师起锅，热气最足的几秒就能留给快门。",
+  },
+  {
+    name: "影片剪辑",
+    body: "把备菜、烹饪和上桌串成一段故事。切菜的刀声、爆炒的油响，都可以成为镜头之间的节拍。",
+  },
+  {
+    name: "色彩调整",
+    body: "从屏幕上的示波器回到盘子里的颜色。校正白平衡，再微调红油、青椒与瓷器的明暗和饱和度。",
+  },
+];
+
+function Studio() {
+  const { index, move, select } = useCarousel(stages.length);
+  const drag = useRef<number | null>(null);
+  const dragged = useRef(false);
   return (
-    <button type="button" className="cv-round" aria-label={copied ? "邮箱已复制" : "复制邮箱"} onClick={() => void copy()}>
-      <CopyIcon />
-    </button>
+    <section className="studio wrap" id="studio" aria-label="工作室">
+      <div className="studio-copy">
+        <p className="eyebrow">
+          创作过程 <span>/</span> IN THE STUDIO
+        </p>
+        <h2>
+          从分镜到成片<em>Behind the scenes.</em>
+        </h2>
+        <SlideControls index={index} count={stages.length} move={move} />
+        <div aria-live="polite" className="stage-info" key={index}>
+          <h3>{stages[index].name}</h3>
+          <p>{stages[index].body}</p>
+        </div>
+      </div>
+      <div className="stage-gallery">
+        <div
+          className="deck"
+          onPointerDown={(e) => {
+            if (!e.isPrimary || e.button !== 0) return;
+            drag.current = e.clientX;
+            dragged.current = false;
+            (e.target as Element).setPointerCapture(e.pointerId);
+          }}
+          onPointerCancel={() => {
+            drag.current = null;
+          }}
+          onPointerUp={(e) => {
+            if (drag.current === null || !e.isPrimary) return;
+            const dx = e.clientX - drag.current;
+            drag.current = null;
+            if (Math.abs(dx) < 40) return;
+            dragged.current = true;
+            move(dx > 0 ? -1 : 1);
+          }}
+        >
+          {deskStills.map((still, i) => {
+            const offset = (i - index + stages.length) % stages.length;
+            return (
+              <button
+                key={still.id}
+                data-position={offset}
+                onClick={(e) => {
+                  if (!dragged.current || e.detail === 0) move(offset || 1);
+                }}
+                aria-label={offset ? stages[i].name : "下一步"}
+                tabIndex={offset ? -1 : 0}
+              >
+                <picture>
+                  <source srcSet={still.webp} type="image/webp" />
+                  <img
+                    src={still.jpg}
+                    alt={still.alt}
+                    draggable="false"
+                    width="864"
+                    height="1152"
+                    loading="lazy"
+                  />
+                </picture>
+              </button>
+            );
+          })}
+        </div>
+        <div className="stage-thumbs">
+          {deskStills.map((still, i) => (
+            <button
+              key={still.id}
+              onClick={() => select(i)}
+              aria-pressed={index === i}
+              aria-label={stages[i].name}
+            >
+              <img src={still.webp} alt="" loading="lazy" />
+            </button>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 
-function SunIcon() {
+function Practice() {
+  const [query, setQuery] = useState("");
+  const q = query.trim().toLowerCase();
+  const tools = software.filter((s) => [s.zh, s.name, s.body].join(" ").toLowerCase().includes(q));
+  const results = skills.filter((s) => [s.zh, s.en, s.body].join(" ").toLowerCase().includes(q));
+
   return (
-    <svg viewBox="0 0 24 24" aria-hidden>
-      <circle cx="12" cy="12" r="4" />
-      <path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19" fill="none" stroke="currentColor" strokeWidth="1.6" />
-    </svg>
+    <section className="profile-section">
+      <div className="section-heading">
+        <h2>
+          专业技能 <em>Expertise</em>
+        </h2>
+        <input
+          type="search"
+          className="find"
+          aria-label="搜索技能或软件"
+          placeholder="搜索技能或软件"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+        />
+      </div>
+      <ul className="expertise">
+        {results.map((item) => (
+          <li key={item.zh}>
+            <h3>
+              {item.zh} <em>{item.en}</em>
+            </h3>
+            <p>{item.body}</p>
+          </li>
+        ))}
+      </ul>
+      {tools.length > 0 ? (
+        <details className="software" open={q ? true : undefined}>
+          <summary>
+            常用软件 <em>Toolkit</em>
+          </summary>
+          <ul className="expertise">
+            {tools.map((item) => (
+              <li key={item.name}>
+                <h3>{item.name}</h3>
+                <p>{item.body}</p>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : (
+        !results.length && <p role="status">没有匹配的技能或软件</p>
+      )}
+    </section>
   );
 }
 
-function SearchIcon() {
+export function About() {
   return (
-    <svg viewBox="0 0 24 24" aria-hidden>
-      <path d="M16.57 16.15A9 9 0 1 0 15 17.46h0l6.25 6.25 1.42-1.42Zm-3-.14a7.07 7.07 0 1 1 1.56-1.28 6.88 6.88 0 0 1-1.56 1.28Z" />
-    </svg>
-  );
-}
-
-function CopyIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>
-      <rect x="5" y="5" width="8" height="8" rx="1.4" fill="none" stroke="currentColor" strokeWidth="1.3" />
-      <path d="M4 11V3.5A1.5 1.5 0 0 1 5.5 2H11" fill="none" stroke="currentColor" strokeWidth="1.3" />
-    </svg>
+    <>
+      <main className="profile">
+        <ProfileHero />
+        <Studio />
+        <div className="wrap">
+          <Practice />
+          <section className="profile-section history">
+            <h2>
+              工作经历 <em>Experience</em>
+            </h2>
+            <dl className="metrics">
+              <div>
+                <dt>影像创作</dt>
+                <dd>
+                  9<small>年</small>
+                </dd>
+              </div>
+              <div>
+                <dt>服务门店</dt>
+                <dd>
+                  14<small>家</small>
+                </dd>
+              </div>
+              <div>
+                <dt>拍摄菜品</dt>
+                <dd>
+                  200<sup>+</sup>
+                  <small>道</small>
+                </dd>
+              </div>
+            </dl>
+            <ol>
+              {experience.map((job) => (
+                <li key={job.id}>
+                  <div>
+                    {job.period} <span>{job.role}</span>
+                  </div>
+                  <h3>{job.company}</h3>
+                  <p>{job.body}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+          <section className="profile-section history">
+            <h2>
+              教育背景 <em>Education</em>
+            </h2>
+            <div>
+              <p>2015 – 2017</p>
+              <h3>宜宾学院</h3>
+              <p>物流管理 · 本科</p>
+            </div>
+          </section>
+        </div>
+      </main>
+      <Contact />
+    </>
   );
 }

@@ -15,14 +15,19 @@ export function href(path: string) {
 
 export function go(path: string) {
   const next = href(path);
-  if (`${window.location.pathname}${window.location.search}` !== next) {
+  if (`${window.location.pathname}${window.location.search}${window.location.hash}` !== next) {
     history.pushState({}, "", next);
   }
   window.dispatchEvent(new PopStateEvent("popstate"));
-  window.scrollTo(0, 0);
+  if (path.endsWith("#contact")) {
+    document.getElementById("contact")?.scrollIntoView();
+  } else {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
 }
 
 export function migrateLegacyHash() {
+  if (pathOf() !== "/") return;
   const hash = window.location.hash;
   if (hash === "#about" || hash === "#contact") {
     history.replaceState(null, "", `${href("/about")}${hash === "#contact" ? "#contact" : ""}`);
@@ -47,14 +52,18 @@ export function usePath() {
   return path;
 }
 
-export function Link({
-  to,
-  onClick,
-  ...props
-}: { to: string } & AnchorHTMLAttributes<HTMLAnchorElement>) {
+export function Link({ to, onClick, ...props }: { to: string } & AnchorHTMLAttributes<HTMLAnchorElement>) {
   const click = (event: MouseEvent<HTMLAnchorElement>) => {
     onClick?.(event);
-    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    if (
+      event.defaultPrevented ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey ||
+      event.button !== 0
+    )
+      return;
     event.preventDefault();
     go(to);
   };

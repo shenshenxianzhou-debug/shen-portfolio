@@ -77,6 +77,7 @@ export const collectionSections: { id: string; category: WorkCategory; heading: 
 ];
 
 export type HomeSlide = {
+  thumb: string;
   slug: string;
   title: string;
   alt: string;
@@ -94,6 +95,7 @@ export const homeSlides: HomeSlide[] = data.home_slider.map((slug) => {
     alt: hit.image.title,
     category: hit.work.category,
     full: hit.image.full,
+    thumb: hit.image.thumbWebp,
     workId: hit.work.id,
   };
 });
@@ -148,14 +150,26 @@ export const software = [
 ] as const;
 
 export const skills = [
-  { zh: "美食拍摄", en: "Food photography", body: "用光影突出菜品质感，平衡中式美学与现代感。" },
-  { zh: "视频剪辑", en: "Video editing", body: "宣传片、短视频与成片结构。" },
-  { zh: "视频调色", en: "Colour grading", body: "在达芬奇里完成色彩与质感。" },
-  { zh: "AI 动画特效", en: "AI animation", body: "用 AI 辅助脚本、换背景与短片生成，再和 After Effects 做基础包装。" },
-  { zh: "影视合作", en: "Film collaboration", body: "可按项目打包，也可单点导演、摄影、剪辑或调色，不公示价格。" },
-  { zh: "编导策划", en: "Directing", body: "从策划、分镜到拍摄的全流程导演工作。" },
+  { zh: "美食拍摄", en: "Food photography", body: "拍摄菜单、季节新品与餐饮品牌主视觉。" },
+  { zh: "视频剪辑", en: "Video editing", body: "剪辑餐饮宣传片、纪录片素材与社交平台短片。" },
+  {
+    zh: "视频调色",
+    en: "Colour grading",
+    body: "在达芬奇里校色，让不同机位拍出的肤色和食材颜色保持一致。",
+  },
+  {
+    zh: "AI 动画特效",
+    en: "AI animation",
+    body: "用 AI 辅助脚本、换背景与短片生成，再和 After Effects 做基础包装。",
+  },
+  {
+    zh: "影视合作",
+    en: "Film collaboration",
+    body: "可承接整支影片，也可单独参与导演、摄影、剪辑或调色。",
+  },
+  { zh: "编导策划", en: "Directing", body: "从品牌故事和菜品特色出发，写脚本、画分镜，安排现场拍摄。" },
   { zh: "活动跟拍", en: "Event coverage", body: "新品发布、周年庆、开业等现场跟拍。" },
-  { zh: "短视频策划", en: "Short-form", body: "抖音、视频号等内容策划，含节气与套餐向内容。" },
+  { zh: "短视频策划", en: "Short-form", body: "围绕节气、新菜与套餐，为抖音和视频号策划系列内容。" },
 ] as const;
 
 export const socials = [
@@ -164,10 +178,26 @@ export const socials = [
   { label: "QQ", value: "185204359" },
 ] as const;
 
+// Editorial covers from the photo collection. Films are hosted on Xinpianchang.
 export const films = [
-  { index: "01", id: "a13871490", href: "https://www.xinpianchang.com/a13871490" },
-  { index: "02", id: "a13871473", href: "https://www.xinpianchang.com/a13871473" },
-  { index: "03", id: "a13871467", href: "https://www.xinpianchang.com/a13871467" },
+  {
+    index: "01",
+    cover: thumbWebpUrl("fenzheng-paigu"),
+    id: "a13871490",
+    href: "https://www.xinpianchang.com/a13871490",
+  },
+  {
+    index: "02",
+    cover: thumbWebpUrl("qiaoshi-fangyu-yulazi"),
+    id: "a13871473",
+    href: "https://www.xinpianchang.com/a13871473",
+  },
+  {
+    index: "03",
+    cover: thumbWebpUrl("chunsun-chaorou"),
+    id: "a13871467",
+    href: "https://www.xinpianchang.com/a13871467",
+  },
 ] as const;
 
 export const profileHref = XINPIANCHANG;

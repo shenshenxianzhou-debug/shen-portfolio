@@ -106,3 +106,10 @@
   font-display: swap;
   src: url("./fonts/noto-sans-sc-900.woff2") format("woff2");
 }
+
+@font-face {
+  font-family: "Noto Serif SC";
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/noto-serif-sc-400.woff2") format("woff2");
+}

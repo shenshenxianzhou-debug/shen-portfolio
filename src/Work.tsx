@@ -1,65 +1,91 @@
+import { useState } from "react";
 import { XINPIANCHANG } from "./asset";
-import { films, workById } from "./content";
+import { films, photos, works } from "./content";
 import { Link } from "./router";
-import { SiteHeader } from "./SiteHeader";
-import "./pages.css";
+import { Arrow } from "./SiteHeader";
+import { Lightbox } from "./Lightbox";
+import { pad } from "./Carousel";
 
 export function WorkPage({ kind, id }: { kind: "photo" | "film"; id: string }) {
-  if (kind === "photo") {
-    const work = workById(id);
-    if (!work) return <Missing />;
+  const [zoom, setZoom] = useState<number | null>(null);
+  const work = kind === "photo" && works.find((item) => item.id === id);
+  const film = kind === "film" && films.find((item) => item.index === id);
+  if (!work && !film) {
     return (
-      <div className="work-page">
-        <SiteHeader />
-        <article className="frame">
-          <Link className="back" to="/portfolio">
-            返回作品集
-          </Link>
-          <h1>{work.title}</h1>
-          <p>{work.category}</p>
-          <div className="shots">
-            {work.images.map((image) => (
-              <figure key={image.slug}>
-                <img src={image.full} alt={image.title} width={image.width} height={image.height} />
-                {image.title !== work.title ? <figcaption>{image.title}</figcaption> : null}
-              </figure>
-            ))}
-          </div>
-        </article>
-      </div>
+      <main className="wrap empty">
+        <h1>找不到这件作品</h1>
+        <Link to="/portfolio">返回作品集</Link>
+      </main>
     );
   }
+  const series = work
+    ? works.filter((item) => item.category === work.category).map((item) => item.id)
+    : films.map((item) => item.index);
+  const index = series.indexOf(id);
+  const next = (dir: number) => `/work/${kind}/${series[(index + dir + series.length) % series.length]}`;
 
-  const film = films.find((item) => item.index === id);
-  if (!film) return <Missing />;
   return (
-    <div className="work-page">
-      <SiteHeader />
-      <article className="frame">
-        <Link className="back" to="/portfolio">
-          返回作品集
+    <main className="wrap detail">
+      <div className="work-nav">
+        <Link to={film ? "/portfolio#films" : "/portfolio"}>
+          <Arrow direction="left" />
+          作品集
         </Link>
-        <h1>影片 {film.index}</h1>
-        <p>成片发布在新片场，编号 {film.id}。</p>
-        <p>
-          <a href={film.href}>在新片场打开</a>
-        </p>
-        <p>
-          <a href={XINPIANCHANG}>作者主页</a>
-        </p>
-      </article>
-    </div>
-  );
-}
-
-function Missing() {
-  return (
-    <div className="work-page">
-      <SiteHeader />
-      <article className="frame">
-        <h1>没有这件作品</h1>
-        <Link to="/portfolio">返回作品集</Link>
-      </article>
-    </div>
+        <span>
+          {work ? work.category : "影片"}　{pad(index + 1)} / {pad(series.length)}
+        </span>
+        <div>
+          <Link to={next(-1)} aria-label="上一组">
+            <Arrow direction="left" />
+          </Link>
+          <Link to={next(1)} aria-label="下一组">
+            <Arrow />
+          </Link>
+        </div>
+      </div>
+      {work && (
+        <>
+          <h1>{work.title}</h1>
+          {work.images.map((image, i) => (
+            <figure key={image.slug}>
+              <button
+                aria-label={`放大${image.title}`}
+                onClick={() => setZoom(photos.findIndex((photo) => photo.src === image.full))}
+              >
+                <img
+                  src={image.full}
+                  alt={image.title}
+                  width={image.width}
+                  height={image.height}
+                  loading={i === 0 ? "eager" : "lazy"}
+                />
+              </button>
+              {work.images.length > 1 && (
+                <figcaption>
+                  {pad(i + 1)}　{image.title}
+                </figcaption>
+              )}
+            </figure>
+          ))}
+          <Lightbox index={zoom} onChange={setZoom} />
+        </>
+      )}
+      {film && (
+        <div className="film-detail">
+          <img src={film.cover} alt="" />
+          <p className="eyebrow">新片场 / {film.id}</p>
+          <h1>影片 {film.index}</h1>
+          <a className="filled" href={film.href} target="_blank" rel="noreferrer">
+            在新片场观看 <Arrow direction="out" />
+          </a>
+          <a href={XINPIANCHANG} target="_blank" rel="noreferrer">
+            作者主页
+          </a>
+        </div>
+      )}
+      <Link className="text-cta" to={next(1)}>
+        下一组作品 <Arrow />
+      </Link>
+    </main>
   );
 }
