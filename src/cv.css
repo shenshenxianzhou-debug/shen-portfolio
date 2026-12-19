@@ -110,3 +110,16 @@
   .intro-body p:first-child {font-size:18px;}
   .education span {margin-left:10px;}
 }
+.intro .actions {gap:clamp(14px,1.6vw,32px);}
+.intro .actions .under {gap:6px;}
+@media (max-width:400px) {
+  .intro .actions {gap:14px;}
+  .intro .actions .filled {min-height:46px; padding:0 14px; gap:7px;}
+  .intro .actions a,.occupation { font-size:14px; }
+  .occupation {letter-spacing:.02em;}
+  .occupation span {margin-left:7px; padding-left:10px;}
+}
+@media (max-width:355px) {
+  .intro .actions .under svg { display:none; }
+  .occupation {font-size:13px;}
+}

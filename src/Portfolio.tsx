@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { collectionSections, films, works, categoryName, photoTitle } from "./content";
+import { Channel } from "./Channel";
 import { XINPIANCHANG } from "./asset";
 import { Link } from "./router";
 import { Arrow, Contact } from "./SiteHeader";
@@ -147,15 +148,15 @@ export function FilmPage() {
           <h1>
             影片 <em>Films</em>
           </h1>
+          <a className="under" href="#screenings">新片场作品 <Arrow direction="down" /></a>
+        </div>
+        <Channel />
+        <div className="page-lead film-external" id="screenings">
+          <h2>新片场作品</h2>
           <a className="under" href={XINPIANCHANG} target="_blank" rel="noreferrer">
             新片场主页 <Arrow direction="out" />
           </a>
         </div>
-        <p className="film-intro">
-          我为餐饮品牌策划和拍摄宣传片、节气短片，也参与纪录片拍摄。
-          <br />
-          从前期分镜到剪辑调色，可独立完成一支影片的制作。
-        </p>
         <ul className="film-list">
           {films.map((film) => (
             <li key={film.id}>

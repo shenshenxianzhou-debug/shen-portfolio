@@ -9,7 +9,7 @@ import "./pages.css";
 import "./cv.css";
 
 const pages = {
-  "/": { title: "沈现周 · 美食摄影师与影像编导", render: HomePage },
+  "/": { title: "沈现周 · 餐饮品牌影像编导与美食摄影师", render: HomePage },
   "/about": { title: "关于沈现周", render: About },
   "/portfolio": { title: "摄影作品", render: PortfolioPage },
   "/films": { title: "影片", render: FilmPage },
@@ -25,7 +25,7 @@ export default function App() {
     const title = page?.title ?? document.querySelector("h1")?.textContent;
     document.title = title ? `${title} · 灵活的左撇子` : "灵活的左撇子";
     const anchor = window.location.hash;
-    if (anchor === "#experience" || anchor === "#studio")
+    if (anchor === "#experience" || anchor === "#studio" || anchor === "#screenings")
       document.getElementById(anchor.slice(1))?.scrollIntoView();
   }, [path, page]);
 

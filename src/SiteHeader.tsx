@@ -196,7 +196,7 @@ function CopyContact({ label, value }: { label: string; value: string }) {
 
 export function ResumeLink() {
   return (
-    <a className="under" href={asset("shen-xianzhou.pdf")} download="沈现周-美食摄影与影像编导.pdf">
+    <a className="under" href={asset("shen-xianzhou.pdf")} download="沈现周-餐饮品牌影像编导与美食摄影师.pdf">
       下载履历 <span>PDF</span>
       <svg
         width="18"
@@ -272,7 +272,7 @@ const topics = [
     rows: [
       ["摄影摄像", "菜品主视觉、门店菜单、活动跟拍与酒店产品摄影"],
       ["影像编导", "品牌宣传片的策划、分镜、现场拍摄和成片制作"],
-      ["内容运营", "抖音、视频号的节气选题及门店套餐内容"],
+      ["内容运营", "成都南堂馆视频号的独立策划、制作与发布"],
     ],
     email: "职位沟通",
     body: "沈现周，你好！\n\n公司与岗位\n工作地点\n岗位职责\n沟通时间与联系方式",

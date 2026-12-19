@@ -41,7 +41,7 @@ export function HomePage() {
           成都 <i /> Food &amp; Film
         </p>
         <h1>沈现周</h1>
-        <p className="identity">美食摄影师 · 影像编导</p>
+        <p className="identity">餐饮品牌影像编导 · 美食摄影师</p>
         <div className="actions">
           <Link className="under" to="/portfolio">
             摄影作品 <Arrow direction="out" />
