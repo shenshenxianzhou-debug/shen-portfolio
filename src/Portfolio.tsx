@@ -1,40 +1,48 @@
 import { useEffect, useState } from "react";
-import { collectionSections, films, works } from "./content";
+import { collectionSections, films, works, categoryName, photoTitle } from "./content";
+import { XINPIANCHANG } from "./asset";
 import { Link } from "./router";
 import { Arrow, Contact } from "./SiteHeader";
 
-const filters = [{ id: "all", category: "全部" }, ...collectionSections, { id: "films", category: "影片" }];
-
-const items = [
-  ...works.map((work) => ({
-    category: work.category,
-    title: work.title,
-    tags: work.allTitles,
-    to: `/work/photo/${work.id}`,
-    cover: work.images[0].thumbWebp,
-    count: work.images.length,
-  })),
-  ...films.map((film) => ({
-    category: "影片",
-    title: `影片 ${film.index}`,
-    tags: [film.id, "新片场"],
-    to: `/work/film/${film.index}`,
-    cover: film.cover,
-    count: 0,
-  })),
+// Interleave finished dishes, hands at work and drinks in the opening edit.
+const edit = [
+  "gongjiao-ruge",
+  "shougong-mo-qinghuajiao",
+  "siji-yutou",
+  "gongbao-meigui-xiaqiu",
+  "jiunian-baihe-lianzi-dun-xueli",
+  "qiaoshi-fangyu-yulazi",
+  "laomian-kaihua-mantou",
+  "yinghua",
+  "huajiao-yanju-diwangxie",
+  "sancui",
+  "xiaoguan-tese-jihe",
+  "lianzi-haishen-penhuo",
 ];
+const featured = edit.map((id) => works.find((work) => work.id === id)!);
 
+const filters = [
+  { id: "selected", title: "精选", items: featured },
+  ...collectionSections.map((f) => ({
+    id: f.id,
+    title: f.category === "场景" ? "后厨纪实" : f.category,
+    items: works.filter((work) => work.category === f.category),
+  })),
+  { id: "all", title: "全部", items: works },
+];
 function readFilter() {
   return filters.find((filter) => "#" + filter.id === location.hash) ?? filters[0];
 }
 
+const getQuery = () => new URLSearchParams(location.search).get("q") ?? "";
+
 export function PortfolioPage() {
   const [active, setActive] = useState(readFilter);
-  const [query, setQuery] = useState(() => new URLSearchParams(location.search).get("q") ?? "");
+  const [query, setQuery] = useState(getQuery);
   useEffect(() => {
     const sync = () => {
       setActive(readFilter());
-      setQuery(new URLSearchParams(location.search).get("q") ?? "");
+      setQuery(getQuery());
     };
     window.addEventListener("popstate", sync);
     return () => window.removeEventListener("popstate", sync);
@@ -46,32 +54,33 @@ export function PortfolioPage() {
     history.replaceState(
       null,
       "",
-      location.pathname + search + (filter.id === "all" ? "" : "#" + filter.id),
+      location.pathname + search + (filter.id === "selected" ? "" : "#" + filter.id),
     );
     window.scrollTo({ top: 0, behavior: "instant" });
   }
-  const visible = items.filter(
-    (item) =>
-      (active.id === "all" || item.category === active.category) &&
-      [item.title, item.category, ...item.tags]
-        .join(" ")
-        .toLowerCase()
-        .includes(query.trim().toLowerCase()),
-  );
-
+  const q = query.trim().toLowerCase();
+  const visible = q
+    ? works.filter((work) =>
+        [work.title, photoTitle(work), work.category, categoryName(work), ...work.allTitles]
+          .join(" ")
+          .toLowerCase()
+          .includes(q),
+      )
+    : active.items;
+  const back = location.search + location.hash;
   return (
     <>
       <main className="wrap archive">
-        <div className="section-heading">
+        <div className="page-lead">
           <h1>
-            作品集 <em>Selected works.</em>
+            摄影作品 <em>Photography</em>
           </h1>
           <input
             type="search"
             className="find"
             value={query}
-            aria-label="搜索作品"
-            placeholder="搜索作品"
+            aria-label="搜索全部摄影作品"
+            placeholder="搜索全部摄影作品"
             onChange={(e) => update(active, e.target.value)}
           />
         </div>
@@ -79,49 +88,94 @@ export function PortfolioPage() {
           {filters.map((filter) => (
             <button
               key={filter.id}
-              aria-pressed={active.id === filter.id}
+              aria-pressed={!q && active.id === filter.id}
               onClick={() => update(filter, "")}
             >
-              {filter.category}
-              <sup>
-                {filter.id === "all"
-                  ? items.length
-                  : items.filter((w) => w.category === filter.category).length}
-              </sup>
+              {filter.title}
+              <sup>{filter.items.length}</sup>
             </button>
           ))}
         </div>
-        {visible.length === 0 && (
-          <div className="empty" role="status">
-            没有匹配的作品
-            <button className="text-cta" onClick={() => update(filters[0], "")}>
-              查看全部 <Arrow />
-            </button>
-          </div>
+        {q && (
+          <p role="status" className="result-count">
+            找到 {visible.length} 组作品 <button onClick={() => update(active, "")}>清除搜索 ×</button>
+          </p>
         )}
-        <ul className="work-grid">
+        {visible.length === 0 && <div className="empty">试试菜名或食材，比如「花椒」</div>}
+        <ul className={"work-grid" + (!q && active.id === "selected" ? " curated" : "")}>
           {visible.map((work, i) => (
-            <li key={work.to}>
-              <Link className="entry" to={work.to}>
+            <li key={work.id}>
+              <Link className="entry" to={`/work/photo/${work.id}${back}`}>
                 <div className="cover">
-                  <img src={work.cover} alt="" loading={i < 6 ? "eager" : "lazy"} decoding="async" />
+                  <img
+                    src={work.images[0].thumbWebp}
+                    alt=""
+                    loading={i < 4 ? "eager" : "lazy"}
+                    decoding="async"
+                  />
                   <span className="enter-mark">
                     <Arrow direction="out" />
                   </span>
-                  {!work.count && (
-                    <span className="play-mark" aria-hidden>
-                      ▶
-                    </span>
-                  )}
                 </div>
                 <div className="entry-caption">
-                  <h2>{work.title}</h2>
+                  <h2>{photoTitle(work)}</h2>
                   <span>
-                    {work.category}
-                    {work.count > 1 && ` · ${work.count} 张`}
+                    {categoryName(work)}
+                    {work.images.length > 1 && ` · ${work.images.length} 张`}
                   </span>
                 </div>
               </Link>
+            </li>
+          ))}
+        </ul>
+        {!q && active.id !== "all" && (
+          <button className="under view-all" onClick={() => update(filters[filters.length - 1], "")}>
+            浏览全部 {works.length} 组摄影作品 <Arrow />
+          </button>
+        )}
+      </main>
+      <Contact />
+    </>
+  );
+}
+
+export function FilmPage() {
+  return (
+    <>
+      <main className="wrap films">
+        <div className="page-lead">
+          <h1>
+            影片 <em>Films</em>
+          </h1>
+          <a className="under" href={XINPIANCHANG} target="_blank" rel="noreferrer">
+            新片场主页 <Arrow direction="out" />
+          </a>
+        </div>
+        <p className="film-intro">
+          我为餐饮品牌策划和拍摄宣传片、节气短片，也参与纪录片拍摄。
+          <br />
+          从前期分镜到剪辑调色，可独立完成一支影片的制作。
+        </p>
+        <ul className="film-list">
+          {films.map((film) => (
+            <li key={film.id}>
+              <Link
+                className="film-still"
+                to={`/work/film/${film.index}`}
+                aria-label={`影片 ${film.index} 详情`}
+              >
+                <img src={film.cover} alt="" />
+                <span>Film {film.index}</span>
+              </Link>
+              <a className="play" href={film.href} target="_blank" rel="noreferrer">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 12 12" fill="currentColor" aria-hidden>
+                    <path d="M2 1 11 6 2 11Z" />
+                  </svg>
+                  在新片场观看
+                </span>
+                <Arrow direction="out" />
+              </a>
             </li>
           ))}
         </ul>

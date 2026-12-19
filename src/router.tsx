@@ -19,26 +19,24 @@ export function go(path: string) {
     history.pushState({}, "", next);
   }
   window.dispatchEvent(new PopStateEvent("popstate"));
-  if (path.endsWith("#contact")) {
-    document.getElementById("contact")?.scrollIntoView();
-  } else {
-    window.scrollTo({ top: 0, behavior: "instant" });
-  }
+  window.scrollTo({ top: 0, behavior: "instant" });
 }
 
 export function migrateLegacyHash() {
-  if (pathOf() !== "/") return;
   const hash = window.location.hash;
-  if (hash === "#about" || hash === "#contact") {
-    history.replaceState(null, "", `${href("/about")}${hash === "#contact" ? "#contact" : ""}`);
-    return;
-  }
-  if (hash === "#gallery" || hash === "#films") {
-    history.replaceState(null, "", `${href("/portfolio")}${hash === "#films" ? "#films" : ""}`);
-    return;
-  }
-  if (hash === "#top" || hash === "#fields") {
-    history.replaceState(null, "", href("/"));
+  const path = pathOf();
+  if (hash === "#films" && (path === "/portfolio" || path === "/")) {
+    history.replaceState(null, "", href("/films"));
+  } else if (hash === "#contact") {
+    history.replaceState(null, "", href("/contact"));
+  } else if (path === "/") {
+    const routes: Record<string, string> = {
+      "#about": "/about",
+      "#gallery": "/portfolio",
+      "#top": "/",
+      "#fields": "/contact",
+    };
+    if (routes[hash]) history.replaceState(null, "", href(routes[hash]));
   }
 }
 

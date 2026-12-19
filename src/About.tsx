@@ -1,178 +1,129 @@
 import { useEffect, useRef, useState } from "react";
-import { SlideControls, useCarousel, pad } from "./Carousel";
-import { deskStills, skills, software, works } from "./content";
 import { asset } from "./asset";
-import { usePrefersReducedMotion } from "./ui";
+import { software, workById } from "./content";
+import { Lightbox } from "./Lightbox";
 import { Link } from "./router";
-import { Arrow, Contact } from "./SiteHeader";
+import { Arrow, Contact, ResumeLink } from "./SiteHeader";
+import { usePrefersReducedMotion } from "./ui";
 
 const experience = [
   {
-    id: "nantang",
-    period: "2021.07 – 至今",
-    company: "四川荟东方餐饮集团有限公司（南堂馆）",
+    period: "2021.07 — 至今",
+    company: "四川荟东方餐饮集团有限公司",
     role: "摄影摄像师",
-    body: "负责 14 家门店、200 余道菜品的主视觉与视频拍摄，统一品牌影像风格。主导两支十五周年宣传片，从分镜到剪辑调色独立完成，参与集团纪录片拍摄。",
+    body: [
+      "为南堂馆等品牌拍摄新店菜单、时令菜品和套餐，覆盖 14 家门店、200 余道菜品。照片用于门店点餐、大众点评和抖音来客。",
+      "主导两支十五周年宣传片，独立完成策划、分镜、拍摄、剪辑和调色。参与集团纪录片拍摄，策划二十四节气内容，跟拍开业、上新和周年庆。",
+    ],
   },
   {
-    id: "hotel",
-    period: "2020.07 – 2021.07",
+    period: "2020.07 — 2021.07",
     company: "成都七一世外桃源酒店管理有限公司",
     role: "企划专员",
-    body: "拍摄、制作酒店产品图和短视频，负责活动文案与新媒体运营。",
+    body: ["拍摄酒店产品图和短视频，撰写活动文案，负责新媒体运营。"],
   },
   {
-    id: "vr",
-    period: "2017.06 – 2020.01",
+    period: "2017.06 — 2020.01",
     company: "未来之窗科技有限公司",
     role: "摄影摄像",
-    body: "拍摄和制作酒店 VR 全景图，发布至百度地图、携程和飞猪。",
+    body: ["拍摄、制作酒店 VR 全景图，发布至百度地图、携程和飞猪。"],
   },
 ];
 
-const directions = [
-  {
-    name: "美食摄影",
-    en: "Food photography",
-    still: "food-set",
-    video: true,
-    title: "留住刚出锅的那一刻",
-    note: "红盘、花椒和金黄的乳鸽。让光落在表皮上，拍出刚出锅的酥脆。",
-    cover: "gongjiao-ruge",
-    to: "/work/photo/gongjiao-ruge",
-    cta: "看贡椒乳鸽",
-  },
-  {
-    name: "导演策划",
-    en: "Film direction",
-    still: "rimlight",
-    video: true,
-    title: "跟着厨师的手走",
-    note: "从磨青花椒到端上桌，把一道菜的工序拆成分镜，拍下手艺和做菜的人。",
-    cover: "shougong-mo-qinghuajiao",
-    to: "/portfolio#scenes",
-    cta: "看后厨现场",
-  },
-  {
-    name: "剪辑调色",
-    en: "Post-production",
-    still: "davinci/02-side",
-    video: false,
-    title: "让火候留在颜色里",
-    note: "在达芬奇里剪辑、调色，保留食材与灶火的层次，输出 4K HDR 影片。",
-    cover: "lianzi-haishen-penhuo",
-    to: "/portfolio#films",
-    cta: "看影片",
-  },
-];
-
-function MotionPortrait({ scene }: { scene: (typeof directions)[number] }) {
-  const reduce = usePrefersReducedMotion();
-  const video = useRef<HTMLVideoElement>(null);
-  const [paused, setPaused] = useState(reduce);
+function Portrait() {
+  const reduced = usePrefersReducedMotion();
+  const ref = useRef<HTMLVideoElement>(null);
+  const [paused, setPaused] = useState(reduced);
   const [playing, setPlaying] = useState(false);
   const [visible, setVisible] = useState(true);
-  const path = asset(`assets/character/${scene.still}`);
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
-    const el = video.current;
+    const el = ref.current;
     if (!el) return;
     const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
     observer.observe(el);
     return () => observer.disconnect();
-  }, [scene]);
-  useEffect(() => setPaused(reduce), [reduce]);
+  }, []);
+  useEffect(() => setPaused(reduced), [reduced]);
   useEffect(() => {
-    const el = video.current;
+    const el = ref.current;
     if (!el) return;
     if (paused || !visible) el.pause();
     else el.play().catch(() => setPlaying(false));
-  }, [scene, paused, visible]);
-
+  }, [paused, visible]);
   return (
-    <div className="motion-scene" data-scene={scene.still}>
-      <div className="motion-image" key={scene.still}>
-        <img src={path + ".jpg"} alt="沈现周的数字形象" fetchPriority="high" />
-        {scene.video && (
-          <video
-            ref={video}
-            src={path + ".mp4"}
-            poster={path + ".jpg"}
-            preload="none"
-            playsInline
-            muted
-            loop
-            aria-hidden
-            onPlay={() => setPlaying(true)}
-            onPause={() => setPlaying(false)}
-          />
-        )}
-      </div>
-      {scene.video && (
+    <figure className="portrait">
+      <img
+        src={asset("assets/character/hero-camera.jpg")}
+        alt="沈现周手持相机的数字形象"
+        fetchPriority="high"
+      />
+      {!failed && (
+        <video
+          ref={ref}
+          src={asset("assets/character/hero-camera.mp4")}
+          preload="none"
+          playsInline
+          loop
+          muted
+          aria-hidden
+          onPlaying={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+          onError={() => setFailed(true)}
+        />
+      )}
+      <figcaption>数字肖像</figcaption>
+      {!failed && (
         <button
-          className="motion-toggle"
+          type="button"
           aria-label={playing ? "暂停人物动画" : "播放人物动画"}
           onClick={() => {
             if (playing) setPaused(true);
             else {
               setPaused(false);
-              video.current?.play().catch(() => setPlaying(false));
+              ref.current?.play().catch(() => setPlaying(false));
             }
           }}
         >
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden>
-            <path d={playing ? "M2 1h3v10H2zM7 1h3v10H7z" : "M2 1 11 6 2 11Z"} />
+          <svg viewBox="0 0 12 12" width="13" height="13" fill="currentColor" aria-hidden>
+            <path d={playing ? "M2 1h2.5v10H2zM7.5 1H10v10H7.5z" : "M2 1 11 6 2 11Z"} />
           </svg>
-          {playing ? "暂停" : "播放"}
         </button>
       )}
-    </div>
+    </figure>
   );
 }
 
-function ProfileHero() {
-  const { index, select, swipe } = useCarousel(directions.length);
-  const focus = directions[index];
-  const cover = works.find((work) => work.id === focus.cover)?.images[0];
+function Introduction() {
   return (
-    <section className="profile-hero" {...swipe}>
-      <MotionPortrait scene={focus} />
-      <div className="profile-copy">
-        <p className="eyebrow">
-          关于我 <span>/</span> BEHIND THE LENS
+    <section className="intro wrap">
+      <Portrait />
+      <div className="intro-text">
+        <p className="folio">
+          关于我 <i /> About
         </p>
         <h1>
-          沈现周<em>Shen Xianzhou.</em>
+          沈现周<em>Shen Xianzhou</em>
         </h1>
-        <p className="intro">
-          我是灵活的左撇子，一名常驻成都的美食摄影师与导演。
-          <br />
-          我拍餐桌上的川菜，也拍后厨里的手艺。
+        <p className="occupation">
+          美食摄影师 · 影像编导 <span>成都</span>
         </p>
-        <div className="direction-switch" role="group" aria-label="创作方向">
-          {directions.map((dir, n) => (
-            <button key={dir.name} aria-pressed={index === n} onClick={() => select(n)}>
-              {dir.name}
-              <sup>{pad(n + 1)}</sup>
-            </button>
-          ))}
+        <div className="intro-body">
+          <p>我拍川菜，也拍做川菜的人。</p>
+          <p>
+            我从拍酒店全景入行，做影像已有九年。2021 年加入四川荟东方餐饮集团后，我为南堂馆等品牌的 14
+            家门店拍摄了 200 余道菜品。
+          </p>
+          <p>
+            除了菜单和新品摄影，我也为品牌拍影片。两支十五周年宣传片，从写分镜、现场拍摄到剪辑调色，都由我独立完成。
+          </p>
         </div>
-        <div aria-live="polite">
-          <Link key={focus.name} className="case" to={focus.to}>
-            <div>
-              <small>{focus.en}</small>
-              <h2>{focus.title}</h2>
-              <p>{focus.note}</p>
-              <span>
-                {focus.cta} <Arrow direction="out" />
-              </span>
-            </div>
-            {cover && <img src={cover.thumbWebp} alt={cover.title} />}
+        <div className="actions">
+          <Link to="/contact" className="filled">
+            聊聊拍摄 <Arrow direction="out" />
           </Link>
-        </div>
-        <div className="profile-meta">
-          <span>33 岁　/　成都 · 中国</span>
-          <a href="#studio">
-            走进工作室 <Arrow />
+          <a className="under" href="#experience">
+            查看履历 <Arrow direction="down" />
           </a>
         </div>
       </div>
@@ -180,157 +131,95 @@ function ProfileHero() {
   );
 }
 
-const stages = [
-  {
-    name: "分镜策划",
-    body: "动筷子之前，先跟主厨聊聊这道菜。什么时刻最值得拍？是掀开蒸笼，还是热油浇上青花椒的那一秒？",
-  },
-  {
-    name: "拍摄现场",
-    body: "用 Sony A7M4 拍摄菜品与后厨。先把光线和机位定好，等厨师起锅，热气最足的几秒就能留给快门。",
-  },
-  {
-    name: "影片剪辑",
-    body: "把备菜、烹饪和上桌串成一段故事。切菜的刀声、爆炒的油响，都可以成为镜头之间的节拍。",
-  },
-  {
-    name: "色彩调整",
-    body: "从屏幕上的示波器回到盘子里的颜色。校正白平衡，再微调红油、青椒与瓷器的明暗和饱和度。",
-  },
-];
+const dough = workById("laomian-kaihua-process")!;
+const story = [dough.images[0], dough.images[1], workById("laomian-kaihua-mantou")!.images[0]];
+const captions = ["发面", "揉面", "出笼"];
 
-function Studio() {
-  const { index, move, select } = useCarousel(stages.length);
-  const drag = useRef<number | null>(null);
-  const dragged = useRef(false);
+const storyPhotos = story.map((img, i) => ({ src: img.full, thumb: img.thumbWebp, alt: captions[i] }));
+
+function PhotoStory() {
+  const [zoom, setZoom] = useState<number | null>(null);
+
   return (
-    <section className="studio wrap" id="studio" aria-label="工作室">
-      <div className="studio-copy">
-        <p className="eyebrow">
-          创作过程 <span>/</span> IN THE STUDIO
-        </p>
-        <h2>
-          从分镜到成片<em>Behind the scenes.</em>
-        </h2>
-        <SlideControls index={index} count={stages.length} move={move} />
-        <div aria-live="polite" className="stage-info" key={index}>
-          <h3>{stages[index].name}</h3>
-          <p>{stages[index].body}</p>
+    <section id="studio" className="story">
+      <div className="wrap">
+        <div className="story-heading">
+          <div>
+            <p className="folio">
+              拍摄手记 <i /> Field notes
+            </p>
+            <h2>一笼老面馒头</h2>
+          </div>
+          <p>
+            热气拍得出来，筋道怎么拍？这组三张，我把揭盖的瞬间留到最后。先看面团在指间拉出的细丝，再看师傅用掌根把面团压下去的力道。
+          </p>
         </div>
-      </div>
-      <div className="stage-gallery">
-        <div
-          className="deck"
-          onPointerDown={(e) => {
-            if (!e.isPrimary || e.button !== 0) return;
-            drag.current = e.clientX;
-            dragged.current = false;
-            (e.target as Element).setPointerCapture(e.pointerId);
-          }}
-          onPointerCancel={() => {
-            drag.current = null;
-          }}
-          onPointerUp={(e) => {
-            if (drag.current === null || !e.isPrimary) return;
-            const dx = e.clientX - drag.current;
-            drag.current = null;
-            if (Math.abs(dx) < 40) return;
-            dragged.current = true;
-            move(dx > 0 ? -1 : 1);
-          }}
-        >
-          {deskStills.map((still, i) => {
-            const offset = (i - index + stages.length) % stages.length;
-            return (
-              <button
-                key={still.id}
-                data-position={offset}
-                onClick={(e) => {
-                  if (!dragged.current || e.detail === 0) move(offset || 1);
-                }}
-                aria-label={offset ? stages[i].name : "下一步"}
-                tabIndex={offset ? -1 : 0}
-              >
-                <picture>
-                  <source srcSet={still.webp} type="image/webp" />
-                  <img
-                    src={still.jpg}
-                    alt={still.alt}
-                    draggable="false"
-                    width="864"
-                    height="1152"
-                    loading="lazy"
-                  />
-                </picture>
+        <div className="story-strip">
+          {story.map((shot, i) => (
+            <figure key={shot.slug}>
+              <button onClick={() => setZoom(i)} aria-label={`放大照片 · ${captions[i]}`}>
+                <img src={shot.thumbWebp} alt={shot.title} loading="lazy" />
               </button>
-            );
-          })}
-        </div>
-        <div className="stage-thumbs">
-          {deskStills.map((still, i) => (
-            <button
-              key={still.id}
-              onClick={() => select(i)}
-              aria-pressed={index === i}
-              aria-label={stages[i].name}
-            >
-              <img src={still.webp} alt="" loading="lazy" />
-            </button>
+              <figcaption>
+                <span>0{i + 1}</span>
+                {captions[i]}
+              </figcaption>
+            </figure>
           ))}
         </div>
+        <Link to="/portfolio#scenes" className="under">
+          更多后厨纪实 <Arrow />
+        </Link>
       </div>
+      <Lightbox index={zoom} onChange={setZoom} collection={storyPhotos} />
     </section>
   );
 }
 
-function Practice() {
-  const [query, setQuery] = useState("");
-  const q = query.trim().toLowerCase();
-  const tools = software.filter((s) => [s.zh, s.name, s.body].join(" ").toLowerCase().includes(q));
-  const results = skills.filter((s) => [s.zh, s.en, s.body].join(" ").toLowerCase().includes(q));
-
+function Experience() {
   return (
-    <section className="profile-section">
-      <div className="section-heading">
-        <h2>
-          专业技能 <em>Expertise</em>
-        </h2>
-        <input
-          type="search"
-          className="find"
-          aria-label="搜索技能或软件"
-          placeholder="搜索技能或软件"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
+    <section className="wrap career" id="experience">
+      <div className="career-head">
+        <p className="folio">
+          履历 <i /> Résumé
+        </p>
+        <h2>工作经历</h2>
+        <ResumeLink />
       </div>
-      <ul className="expertise">
-        {results.map((item) => (
-          <li key={item.zh}>
-            <h3>
-              {item.zh} <em>{item.en}</em>
-            </h3>
-            <p>{item.body}</p>
-          </li>
-        ))}
-      </ul>
-      {tools.length > 0 ? (
-        <details className="software" open={q ? true : undefined}>
-          <summary>
-            常用软件 <em>Toolkit</em>
-          </summary>
-          <ul className="expertise">
-            {tools.map((item) => (
-              <li key={item.name}>
-                <h3>{item.name}</h3>
-                <p>{item.body}</p>
-              </li>
+      <div>
+        <ol>
+          {experience.map((job) => (
+            <li key={job.company}>
+              <div className="job-meta">
+                <span>{job.period}</span>
+                {job.role}
+              </div>
+              <h3>{job.company}</h3>
+              {job.body.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </li>
+          ))}
+        </ol>
+        <div className="education">
+          <h3>教育背景</h3>
+          <p>
+            宜宾学院 · 物流管理本科 <span>2015 — 2017</span>
+          </p>
+        </div>
+        <details>
+          <summary>拍摄设备与后期工具</summary>
+          <p>Sony A7M4 · 支持 4K HDR 交付</p>
+          <dl>
+            {software.map((tool) => (
+              <div key={tool.name}>
+                <dt>{tool.name}</dt>
+                <dd>{tool.body}</dd>
+              </div>
             ))}
-          </ul>
+          </dl>
         </details>
-      ) : (
-        !results.length && <p role="status">没有匹配的技能或软件</p>
-      )}
+      </div>
     </section>
   );
 }
@@ -339,58 +228,9 @@ export function About() {
   return (
     <>
       <main className="profile">
-        <ProfileHero />
-        <Studio />
-        <div className="wrap">
-          <Practice />
-          <section className="profile-section history">
-            <h2>
-              工作经历 <em>Experience</em>
-            </h2>
-            <dl className="metrics">
-              <div>
-                <dt>影像创作</dt>
-                <dd>
-                  9<small>年</small>
-                </dd>
-              </div>
-              <div>
-                <dt>服务门店</dt>
-                <dd>
-                  14<small>家</small>
-                </dd>
-              </div>
-              <div>
-                <dt>拍摄菜品</dt>
-                <dd>
-                  200<sup>+</sup>
-                  <small>道</small>
-                </dd>
-              </div>
-            </dl>
-            <ol>
-              {experience.map((job) => (
-                <li key={job.id}>
-                  <div>
-                    {job.period} <span>{job.role}</span>
-                  </div>
-                  <h3>{job.company}</h3>
-                  <p>{job.body}</p>
-                </li>
-              ))}
-            </ol>
-          </section>
-          <section className="profile-section history">
-            <h2>
-              教育背景 <em>Education</em>
-            </h2>
-            <div>
-              <p>2015 – 2017</p>
-              <h3>宜宾学院</h3>
-              <p>物流管理 · 本科</p>
-            </div>
-          </section>
-        </div>
+        <Introduction />
+        <PhotoStory />
+        <Experience />
       </main>
       <Contact />
     </>

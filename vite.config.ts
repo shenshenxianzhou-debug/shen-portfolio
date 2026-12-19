@@ -14,7 +14,9 @@ function pagesRoutes(): Plugin {
       const root = "https://shenshenxianzhou-debug.github.io/shen-portfolio/";
       const routes = [
         ["about", "关于沈现周"],
-        ["portfolio", "作品集"],
+        ["portfolio", "摄影作品"],
+        ["films", "影片"],
+        ["contact", "联系沈现周"],
         ...catalog.works.map((work) => [`work/photo/${work.id}`, work.title]),
         ...catalog.films_keep.map((_, i) => {
           const id = String(i + 1).padStart(2, "0");

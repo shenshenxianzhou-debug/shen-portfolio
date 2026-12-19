@@ -65,6 +65,22 @@ export const works: Work[] = data.works.map((work) => ({
   })),
 }));
 
+export function categoryName(work: Work) {
+  return work.category === "场景" ? "后厨纪实" : work.category + "摄影";
+}
+
+export function photoTitle(work: Work) {
+  const titles: Record<string, string> = {
+    "gongjiao-ruge": "贡椒乳鸽",
+    "qiaoshi-fangyu-yulazi": "鱼辣子 · 入坛",
+    "laomian-kaihua-process": "老面开花馒头 · 揉面",
+    "lianzi-haishen-penhuo": "莲子海参 · 过火",
+    "xiaoguan-tese-jihe": "小馆特色菜",
+    "xiaodie-hezhao": "小碟合照",
+  };
+  return titles[work.id] ?? work.title;
+}
+
 const imageIndex = new Map<string, { work: Work; image: WorkImage }>();
 for (const work of works) {
   for (const image of work.images) imageIndex.set(image.slug, { work, image });

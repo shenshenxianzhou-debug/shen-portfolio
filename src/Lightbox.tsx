@@ -1,5 +1,5 @@
 import { useEffect, useRef, type PointerEvent as ReactPointerEvent } from "react";
-import { photos } from "./content";
+import { photos as allPhotos, type Photo } from "./content";
 import { useLockScroll } from "./ui";
 
 const pad = (value: number) => String(value).padStart(2, "0");
@@ -7,8 +7,10 @@ const pad = (value: number) => String(value).padStart(2, "0");
 export function Lightbox({
   index,
   onChange,
+  collection: photos = allPhotos,
 }: {
   index: number | null;
+  collection?: Photo[];
   onChange: (index: number | null) => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
@@ -24,7 +26,7 @@ export function Lightbox({
   }, [index]);
 
   useEffect(() => {
-    if (index === null) return;
+    if (index === null || photos.length < 2) return;
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "ArrowRight") {
         event.preventDefault();
@@ -36,11 +38,11 @@ export function Lightbox({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [index, onChange]);
+  }, [index, onChange, photos]);
 
   const photo = index === null ? null : photos[index];
   const step = (direction: -1 | 1) => {
-    if (index === null) return;
+    if (index === null || photos.length < 2) return;
     onChange((index + direction + photos.length) % photos.length);
   };
 
@@ -86,12 +88,16 @@ export function Lightbox({
           <button type="button" className="lb" aria-label="关闭" onClick={() => onChange(null)}>
             ×
           </button>
-          <button type="button" className="lb prev" aria-label="上一张" onClick={() => step(-1)}>
-            ←
-          </button>
-          <button type="button" className="lb next" aria-label="下一张" onClick={() => step(1)}>
-            →
-          </button>
+          {photos.length > 1 && (
+            <>
+              <button type="button" className="lb prev" aria-label="上一张" onClick={() => step(-1)}>
+                ←
+              </button>
+              <button type="button" className="lb next" aria-label="下一张" onClick={() => step(1)}>
+                →
+              </button>
+            </>
+          )}
         </div>
       )}
     </dialog>
